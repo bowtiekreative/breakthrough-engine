@@ -1,0 +1,143 @@
+[
+  {
+    "id": "1",
+    "title": "Probiotic Potency Home Test Kit \u2014 AliveCheck",
+    "idea_description": "A simple paper dipstick that consumers use to verify whether their probiotic supplement actually contains live bacteria. The user dissolves a capsule in water, dips a strip impregnated with resazurin (a redox-sensitive dye), and reads the color after 15 minutes. Blue = live/metabolically active bacteria (good). Pink/purple = dead bacteria (product may be ineffective). Solves a widespread consumer trust problem: independent lab studies consistently show 30-50% of probiotic supplements contain fewer live CFUs than labeled. Currently no at-home verification tool exists \u2014 consumers rely entirely on brand trust and manufacturer's expiry date.",
+    "build_cost_estimate": "$2,500\u2013$4,000",
+    "build_time_estimate": "14\u201321 days",
+    "components": {
+      "resazurin_sodium_salt": "$60 for 5g (10,000+ tests)",
+      "filter_paper_substrate": "$30 for 500 sheets",
+      "blister_packaging": "$200 for 1,000 packs",
+      "reference_color_chart_printing": "$100",
+      "lab_validation_3rd_party": "$1,500",
+      "misc_buffer_reagents": "$200",
+      "total": "$2,090"
+    },
+    "novelty_verification": {
+      "method": "web_search(\"at-home test probiotic viability kit consumer product\") + web_search(\"probiotic test strip viability consumer\") + web_search(\"probiotic viability indicator strip resazurin consumer\")",
+      "result": "NO consumer product exists. Only lab-grade resazurin assays (Tribioscience, Cayman Chemical, up to $300/kit) and DIY blog guides using the 'milk fermentation test'. Commercially available probiotic testing is lab-only (Pathogenia, sending samples to ISO labs). Patent search reveals no consumer dip-and-read probiotic viability product on the market.",
+      "blue_ocean_status": "CONFIRMED \u2014 no direct competitor"
+    },
+    "why_better": [
+      "Currently consumers have ZERO way to verify if their $30-$80/month probiotic is alive \u2014 this is a trust gap exploited by low-quality brands",
+      "Existing solutions are either lab testing ($150-$500/sample) or the unreliable DIY milk test (false positives from spoilage bacteria)",
+      "Resazurin chemistry is well-established, cheap, and specific to metabolic activity \u2014 the strip turns from blue to pink ONLY if live bacteria are reducing it",
+      "Per-test cost of ~$0.30 would disrupt an industry where the only alternative is blind faith",
+      "Can be sold as a standalone consumer product ($9.99 for 10 tests) or bundled with probiotic subscriptions"
+    ],
+    "morphological_grid_inspiration": {
+      "instrument_slot": "instrument/identity \u2192 the same reagent (resazurin) each time",
+      "action_slot": "action/count \u2192 dip once, read once (single unitary test action)",
+      "object_slot": "object/boundary \u2192 tests only one bottle/pack at a time",
+      "time_slot": "time/point \u2192 at the moment of consumption/opening"
+    }
+  },
+  {
+    "id": "2",
+    "title": "Food Histamine Quick Check \u2014 DietAlert Strips",
+    "idea_description": "Disposable colorimetric test strips for consumers with histamine intolerance (estimated 1-3% of population, plus millions self-diagnosing) to test foods before eating. The user dips a small food sample (blended with provided buffer) onto a paper strip containing histamine dehydrogenase and formazan dye. After 5 minutes, a color chart indicates histamine level as Low/Medium/High (<20 ppm / 20-100 ppm / >100 ppm). Targets the gap between expensive lab-based DAO blood tests ($50-$150 mailed to lab) and the popular 'low-histamine diet' elimination approach where people blindly avoid dozens of foods. Existing industrial strips (Sigma-Aldrich MAS010, BioAssay Systems QQHIST10) cost $80-$150 per 10 strips, require pipettes, and are for R&D/food-manufacturer use only \u2014 not consumer-friendly at all.",
+    "build_cost_estimate": "$3,000\u2013$4,500",
+    "build_time_estimate": "21\u201328 days",
+    "components": {
+      "histamine_dehydrogenase_enzyme": "$400 for 100 reactions",
+      "MTT_formazan_reagent_NAD": "$150",
+      "buffer_salts_and_stabilizers": "$50",
+      "filter_paper_laminates": "$80",
+      "reference_color_card_design": "$200",
+      "safety_validation_3rd_party": "$2,000",
+      "packaging_desiccant_foil": "$300",
+      "total": "$3,180"
+    },
+    "novelty_verification": {
+      "method": "web_search(\"consumer histamine test strip food at-home product\") + web_search(\"paper strip test food histamine intolerance consumer\") + web_search(\"home histamine test food sauerkraut wine consumer product\")",
+      "result": "Industrial histamine quick strips DO exist for manufacturers (Sigma, BioAssay Systems, Assay Genie \u2014 $80-150 for 10 strips, R&D use only, require pipettes and lab procedures). Consumer DAO blood test kits also exist ($50-150, mail-in lab). But NO consumer-friendly dip-and-read histamine strip for testing food at the table exists \u2014 the entire consumer market relies on food lists, apps (Aistamine), and elimination diets. This is a true blue ocean between industrial testing and guesswork.",
+      "blue_ocean_status": "CONFIRMED \u2014 first consumer-friendly food histamine dip test"
+    },
+    "why_better": [
+      "Existing 'solution' for histamine intolerance is an elimination diet lasting 4-6 weeks \u2014 patients guess which foods trigger them, leading to unnecessary restriction and nutritional deficiencies",
+      "DAO blood tests measure enzyme capacity, not actual food content \u2014 someone with normal DAO can still react to very high histamine foods",
+      "Industrial histamine strips ($80-$150 for 10 tests) are priced for labs and require pipettes, timed procedures, and lab training \u2014 inaccessible to consumers",
+      "A consumer strip at ~$2/test with a simple 'dip-blot-compare' workflow would be the first product to let users directly measure histamine in their meal",
+      "Appeals to the growing histamine-intolerance community (millions on Reddit r/HistamineIntolerance, Facebook groups, and low-histamine diet followers)"
+    ],
+    "morphological_grid_inspiration": {
+      "instrument_slot": "instrument/count \u2192 one strip per food test",
+      "object_slot": "object/selection \u2192 test one food among many on the plate",
+      "duration_slot": "duration/boundary \u2192 result in \u22645 min, no prolonged monitoring",
+      "frequency_slot": "frequency/selection \u2192 only when testing an uncertain food"
+    }
+  },
+  {
+    "id": "3",
+    "title": "Family Vital Signs Camera Kiosk \u2014 MirrorVitals",
+    "idea_description": "A low-cost, contactless vital signs monitoring station for the home, built from a Raspberry Pi 5, a high-quality USB webcam with ring light (e.g., NexiGo N960E), and a small touchscreen display. The device uses open-source remote photoplethysmography (rPPG) algorithms to measure heart rate, respiratory rate, heart rate variability, and oxygen saturation from a 30-second face scan \u2014 no wearables, no cuffs. Supports multiple family profiles. Differentiates from the $899 NuraLogix Longevity Mirror (CES 2026) by being a dedicated kiosk at 1/5 the cost with no ongoing subscription, running on fully open-source tools. Academic research (SPWID 2025, Frontiers in Digital Health 2025) confirms consumer webcam + Pi rPPG delivers clinically acceptable accuracy for HR, RR, and SpO2.",
+    "build_cost_estimate": "$150\u2013$250",
+    "build_time_estimate": "14\u201321 days",
+    "components": {
+      "raspberry_pi_5_4gb": "$60",
+      "nexigo_n960e_webcam_ring_light": "$45",
+      "5_inch_touchscreen_display": "$40",
+      "pi_case_and_mounting": "$15",
+      "power_supply_cables": "$15",
+      "sd_card_32gb": "$10",
+      "software_open_source_rPPG": "$0",
+      "total": "$185"
+    },
+    "novelty_verification": {
+      "method": "web_search(\"webcam rPPG family health monitor home device\") + web_search(\"NuraLogix Longevity Mirror price cost\") + web_search(\"USB webcam rPPG vital signs consumer\")",
+      "result": "NuraLogix Longevity Mirror ($899 + $99/yr subscription) exists as a premium smart mirror. FaceHeart SDK exists as a phone-based software solution. Academic rPPG research exists (SPWID 2025, MDPI Sensors 2026). But NO dedicated low-cost (<$250) standalone hardware kiosk for family rPPG exists on the consumer market. The gap: smart mirror is too expensive for most households; phone apps are convenient but don't sit permanently in one spot for passive daily use. A $185 dedicated kiosk for the bathroom wall/vanity hits a novel price point.",
+      "blue_ocean_status": "CONFIRMED \u2014 no sub-$250 dedicated rPPG family kiosk exists"
+    },
+    "why_better": [
+      "NuraLogix Longevity Mirror at $899 + $99/yr is priced for early adopters \u2014 excludes most families",
+      "Smartwatches track similar data but must be worn and charged \u2014 this is passive (just look at it)",
+      "Phone apps exist (FaceHeart) but require opening, positioning, and consistent behavior \u2014 a wall-mounted kiosk is always ready",
+      "Supports 4-6 family members with automatic face recognition \u2014 no wearables to buy per person",
+      "Uses validated open-source algorithms \u2014 no proprietary lock-in, users keep their data locally",
+      "Cost per person for a family of 5: ~$37 each vs $400+ each for smartwatches"
+    ],
+    "morphological_grid_inspiration": {
+      "place_slot": "place/identity \u2192 same place (bathroom/wall) every time",
+      "agent_slot": "agent/aggregation \u2192 all family members use the same device",
+      "action_slot": "action/count \u2192 one 30-second scan per session",
+      "time_slot": "time/frequency \u2192 once per day, same morning routine"
+    }
+  },
+  {
+    "id": "4",
+    "title": "Micronutrient Urine Spot Check \u2014 NutriStrip",
+    "idea_description": "Colorimetric urine test strips that give consumers immediate visual feedback on select micronutrient levels: vitamin C (ascorbic acid), magnesium, and pH+ketone combo for dietary tracking. Designed for people on restricted diets (keto, carnivore, vegan, fasting) who want to quickly check for emerging deficiencies or metabolic state without mailing blood to a lab. Instead of the $150-$400 comprehensive panels (Everlywell, LetsGetChecked) or clinical serum tests, these strips provide a simple 'low-OK-high' readout in 60 seconds. The chemistry is well-established \u2014 ascorbic acid reduces phosphomolybdate (color shift), magnesium forms a colored complex with Titan Yellow, ketones react with nitroprusside \u2014 all proven paper-strip chemistries adapted from clinical methods but newly packaged for nutritional self-monitoring.",
+    "build_cost_estimate": "$1,500\u2013$3,000",
+    "build_time_estimate": "14\u201328 days",
+    "components": {
+      "ascorbic_acid_reagent_phosphomolybdate": "$80",
+      "magnesium_reagent_titan_yellow": "$50",
+      "ketone_reagent_nitroprusside": "$40",
+      "pH_indicator_panel": "$20",
+      "filter_paper_sheets": "$50",
+      "blister_foil_packaging": "$150",
+      "color_reference_chart_design_print": "$120",
+      "lab_validation_panel_testing": "$1,000",
+      "total": "$1,510"
+    },
+    "novelty_verification": {
+      "method": "web_search(\"urine test strip micronutrient vitamin C magnesium home\") + web_search(\"consumer nutrition urine dipstick product\")",
+      "result": "Standard urine dipsticks (Siemens Multistix, Bayer) test glucose, protein, blood, leukocytes, ketones, pH, specific gravity, urobilinogen \u2014 but NOT vitamin C, magnesium, or general nutritional status. No consumer product exists specifically for tracking dietary nutrient sufficiency via urine. The closest is a mail-in micronutrient blood test (Vibrant America, Genova Diagnostics \u2014 $150-$400). A simple paper strip for nutritional tracking is genuinely novel \u2014 current options are either medical-grade urinalysis strips (wrong analytes) or expensive blood panels (wrong price point and turnaround time).",
+      "blue_ocean_status": "CONFIRMED \u2014 no nutritional self-monitoring urine strip product exists"
+    },
+    "why_better": [
+      "People on restrictive diets (keto, vegan, carnivore, elimination) currently have no affordable way to check if they're getting enough key nutrients \u2014 they rely on guesswork or expensive quarterly blood panels",
+      "Standard medical urine strips address infection and metabolic disease, NOT nutritional status \u2014 completely different analyte set",
+      "Mail-in micronutrient tests cost $150-$400 and take 2-3 weeks for results \u2014 useless for real-time dietary adjustment",
+      "Each test costs ~$0.60 vs $150+ for lab panels \u2014 makes daily/weekly self-monitoring economically viable",
+      "Vitamin C and magnesium are particularly relevant because vegans/vegetarians risk deficiency, and these are NOT checked by any existing home test"
+    ],
+    "morphological_grid_inspiration": {
+      "object_slot": "object/count \u2192 test one body (urine sample) at a time",
+      "action_slot": "action/identity \u2192 same readout mechanism each time for comparability",
+      "frequency_slot": "frequency/boundary \u2192 at most once per day (morning routine)",
+      "direction_slot": "direction/identity \u2192 consistent interpretation (trend tracking over time)"
+    }
+  }
+]

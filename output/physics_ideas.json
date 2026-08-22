@@ -1,0 +1,173 @@
+[
+  {
+    "id": "physics_01",
+    "title": "Rotating Shutter Pyroelectric Waste-Heat Harvester",
+    "morphological_grid_inspiration": "Applying 'boundary of instrument' (use only one pyroelectric cell) + 'same action repeatedly' (expose then shade cyclically) + 'one continuous path' rotation. Grid row 33 (direction boundary) + row 42 (frequency identity) inspired the alternating exposure cycle.",
+    "description": "A low-cost device that converts waste heat from a hot surface (e.g., stove pipe, exhaust, solar thermal collector) into electricity using a single commercial pyroelectric PZT disc and a rotating mechanical shutter. A small DC motor or bimetallic thermal actuator slowly rotates a slotted aluminum disc that alternately exposes the pyroelectric element to a hot reference surface and shades it toward ambient air. Each temperature swing (~5-20°C at 0.1-0.5 Hz) generates pyroelectric current via the Olsen cycle. The AC output is rectified and stored in a supercapacitor.",
+    "build_plan": [
+      "Week 1: Source commercial PZT pyroelectric disc (e.g., 38mm×38mm×0.2mm, ~$15 from Eleceram or DigiKey), high-temp DC gear motor (~$12), aluminum sheet for shutter disc (~$5), 3D-printed frame and bearing mount",
+      "Week 2: Assemble shutter mechanism — motor drives slotted disc between hot plate (top) and ambient (bottom). Mount PZT element with thermal paste on a copper heat spreader. Add thermocouple for monitoring.",
+      "Week 3: Build power conditioning — full-bridge rectifier (Schottky diodes, ~$3), 4700µF supercapacitor (~$4), voltage regulator to 3.3V. Interface with INA219 current sensor and ESP32 for data logging.",
+      "Week 4: Characterize — measure open-circuit voltage vs. rotation speed, find optimal frequency for max power transfer. Test with hot plate at 60°C, 80°C, 100°C. Log mW output into capacitor charge time."
+    ],
+    "components": [
+      "PZT pyroelectric disc (38mm, Ag electrodes) — $15",
+      "DC gear motor 3-12V, 5 RPM — $12",
+      "Aluminum sheet 0.5mm for shutter — $5",
+      "3D printer filament (PETG) for frame — $3",
+      "Schottky diode bridge (MBR0540) — $3",
+      "4700µF 25V supercapacitor — $4",
+      "INA219 current sensor — $4",
+      "ESP32 DevKit — $7",
+      "Hot plate heat source (repurpose kitchen hot plate) — $25",
+      "Copper shim, thermal paste, wires, solder — $10"
+    ],
+    "estimated_cost": 88,
+    "estimated_time_days": 28,
+    "commercial_verification": {
+      "search_query": "pyroelectric energy harvester commercial product buy",
+      "findings": "No commercial pyroelectric energy harvesting generator products exist on the market. The rotating shutter approach exists only in academic literature (MDPI Energies 2015, ORNL MEMS scavenger patent). Arkema Piezotech sells pyroelectric polymer film (P(VDF-TrFE)) as a raw material for sensors, NOT as an energy harvester product. PyzoFlex sells printed pyroelectric sensors for temperature/pressure sensing, not power generation. This is a genuine blue ocean — all implementations are lab prototypes.",
+      "commercial_product_exists": false,
+      "closest_existing": "PyzoFlex printed pyroelectric sensors (for sensing only), ORNL MEMS pyroelectric scavenger patent (uncommercialized)"
+    },
+    "why_better": "Thermoelectric generators (TEGs) require a sustained temperature gradient and cost $50-200/W. This device exploits temperature FLUCTUATIONS (common on engine blocks, solar water heaters, stove pipes) where TEGs fail. Total BOM under $90 vs. $500+ for a comparable TEG system. Pyroelectric materials need no gradient — just temporal change — making this suitable for intermittent heat sources like solar thermal or exhaust. At 80°C delta with 0.2Hz cycling, expect 5-15mW continuous — enough to trickle-charge a sensor node.",
+    "grid_insight": "The grid's 'direction boundary' (push only one way) combined with 'frequency identity' (push at the same interval) directly maps to the shutter's unidirectional rotation at constant speed producing identical thermal cycles. 'Boundary of instrument' (use only one PZT element) keeps cost low."
+  },
+  {
+    "id": "physics_02",
+    "title": "Parametric Pendulum Magnetic Spring Broadband Vibration Harvester",
+    "morphological_grid_inspiration": "Row 34 (direction aggregation — push along one continuous path) + row 21 (recipient count — push to one person/sink) + row 6 (action count — push once per cycle). The pendulum's natural parametric amplification maps to 'same push, one continuous stretch, at the same interval'.",
+    "description": "A vibration energy harvester using a magnetically-levitated pendulum that achieves broadband energy capture through parametric excitation. Unlike tuned-mass harvesters that work only at one resonant frequency, this uses a nonlinear magnetic spring (two fixed repelling magnets + one floating magnet pendulum) that widens the response bandwidth by 3-5x. The pendulum swings past stacked copper coils, generating electricity via electromagnetic induction. The key innovation: the pendulum pivot is mounted on a flexure that introduces parametric excitation — the pivot point oscillates vertically from ambient vibration, causing the pendulum to amplify its swing through the parametric resonance effect, even at frequencies far from its natural frequency.",
+    "build_plan": [
+      "Week 1: Source N52 NdFeB disc magnets (25mm×10mm, 3-pack ~$25), magnet wire (AWG 32, ~$8), 3D-print pendulum arm and repelling-magnet mounts. Wind 4 coils (200 turns each) on a 3D-printed bobbin.",
+      "Week 2: Build the parametric flexure mechanism — a thin spring-steel flexure (from feeler gauge stock, ~$5) that allows the pendulum pivot to translate vertically ~2mm while the pendulum swings freely. Mount repelling magnets at base and top of frame for magnetic spring.",
+      "Week 3: Bridge rectifier + 1000µF capacitor + voltage boost converter (BQ25570 energy harvesting IC, ~$12). Mount on perfboard. Add Bluetooth beacon load (HM-10, ~$5) to demonstrate self-powered transmission.",
+      "Week 4: Test on lab shaker (or subwoofer + signal generator) at 5-50Hz, 0.1-0.5g acceleration. Measure power vs frequency. Record parametric amplification bandwidth vs. conventional pendulum."
+    ],
+    "components": [
+      "N52 NdFeB disc magnets 25mm×10mm (3 pcs) — $25",
+      "Magnet wire AWG 32, 200g spool — $8",
+      "3D printer filament (PLA/PETG) — $5",
+      "Spring steel feeler gauge 0.2mm — $5",
+      "BQ25570 energy harvesting IC + breakout — $12",
+      "Schottky diodes (BAT54S) — $3",
+      "1000µF 16V capacitor — $2",
+      "HM-10 BLE module — $5",
+      "Signal generator + subwoofer (or shaker) — reuse",
+      "Hardware (screws, bearings, wires) — $10"
+    ],
+    "estimated_cost": 75,
+    "estimated_time_days": 25,
+    "commercial_verification": {
+      "search_query": "parametric pendulum magnetic spring energy harvester commercial product",
+      "findings": "No commercial product exists for parametric pendulum vibration energy harvesters. Smart-Material sells a linear piezoelectric harvester dev kit ($1,980) but it uses cantilever beams with tip mass, not a parametric pendulum. MDPI papers on 2DOF magnetic spring harvesters (2025) and pendulum electromagnetic harvesters (Clemson thesis, 2012) are all academic. Research prototypes produce 8-70µW at 2-16Hz. No company sells a parametric pendulum energy harvester — this is pure research domain.",
+      "commercial_product_exists": false,
+      "closest_existing": "Smart-Material MFC harvester dev kit ($1,980 — linear piezo cantilever, different physics), Energy Floors/Pavegen (footstep, not vibration)"
+    },
+    "why_better": "Conventional vibration harvesters (piezo cantilevers, tuned-mass) work in a narrow ±0.5Hz band — useless for real-world vibrations that drift. This parametric pendulum + magnetic spring approach achieves 3-5x wider bandwidth (15-20Hz half-power bandwidth) per the literature. BOM under $80 vs $1,980 for a piezo dev kit. Uses parametric amplification to boost swing amplitude without extra energy input — a nonlinear free lunch. Powers BLE beacons indefinitely from HVAC or machinery vibration.",
+    "grid_insight": "'Direction aggregation' (one continuous path) maps to the pendulum's smooth arc. 'Recipient count' (push to one person/sink) maps to a single rectifier/load. 'Action count' (push once) maps to delivering one power pulse per half-swing."
+  },
+  {
+    "id": "physics_03",
+    "title": "Gadolinium Curie Wheel — Low-Grade Waste Heat Engine",
+    "morphological_grid_inspiration": "Row 23 (recipient boundary — push to ONLY one person) + row 4 (agent boundary — only one agent pushes) + row 38 (time point boundary — push only at that one moment). The Curie wheel uses a single heat source, a single cold sink, and one permanent magnet — the moment the Gd passes the Curie point, the magnetic force changes abruptly.",
+    "description": "A solid-state heat engine that converts low-grade waste heat (50-100°C) into rotary mechanical power using the thermomagnetic (Curie) effect. A wheel with 6-8 gadolinium paddles rotates through a hot zone (water bath at ~70°C) where Gd becomes paramagnetic (loses attraction), and a cold zone (~20°C water) where it becomes ferromagnetic again. A stationary NdFeB magnet pulls the cold (ferromagnetic) paddles, creating continuous torque. The wheel drives a small DC motor used as a generator. Unlike a Stirling engine, this has no seals, no working gas, and can run on sub-100°C heat where traditional heat engines are impractical.",
+    "build_plan": [
+      "Week 1: Source gadolinium sheet or foil (99%+ purity, 0.5mm thick, ~$150 from Metall Rare Earth or Alfa Aesar). NdFeB N52 block magnet 50mm×25mm×10mm (~$30). 3D-print wheel hub with 6 paddle slots.",
+      "Week 2: Cut Gd into paddle shapes (~20mm×30mm). Mount on aluminum heat-spreader paddles with thermal epoxy. Build acrylic water bath — hot side (resistive heater + aquarium pump at 70°C) and cold side (ice water or Peltier at 20°C). Add weirs to separate hot/cold zones.",
+      "Week 3: Mount magnet on adjustable arm. Attach wheel to salvaged DC motor (used as generator). Build water circulation with two small submersible pumps ($15 each). Insulate hot bath with foam.",
+      "Week 4: Measure RPM vs. temperature delta. Connect generator to LED load + rectifier. Optimize magnet gap, water flow rate, and paddle geometry. Log power output (expect 50-200mW from first prototype)."
+    ],
+    "components": [
+      "Gadolinium foil 0.5mm, 50mm×50mm (99.9%) — $150",
+      "NdFeB N52 block magnet 50×25×10mm — $30",
+      "3D printer filament (ABS for hot-side) — $5",
+      "DC gear motor (salvaged, used as generator) — $5",
+      "Acrylic sheet 6mm for baths — $15",
+      "Two submersible water pumps 12V — $30",
+      "Resistive heater element 100W — $12",
+      "Aluminum sheet for paddles — $5",
+      "Thermal epoxy — $8",
+      "Bridge rectifier, capacitor, LED load — $5",
+      "Temperature sensors (DS18B20 × 3) — $9",
+      "Assorted tubing, fittings, foam insulation — $20"
+    ],
+    "estimated_cost": 294,
+    "estimated_time_days": 28,
+    "commercial_verification": {
+      "search_query": "gadolinium Curie wheel motor generator commercial product",
+      "findings": "No commercial thermomagnetic generator or Curie wheel product exists. Imagesco sells an educational Curie Effect Heat Engine kit ($35.96) with nickel wire and a candle — this demonstrates the principle with microwatts of power, NOT a useful generator. Nature Communications Engineering (2025) published a Gd-based thermomagnetic generator for marine thermal harvesting (lab prototype). ScienceDirect (2020-2021) papers show linear thermomagnetic motors at 0.41W. Zero commercial generators. Nickel-based Curie wheels from 1970s research. This is entirely pre-commercial.",
+      "commercial_product_exists": false,
+      "closest_existing": "Imagesco Curie Effect Heat Engine kit ($35.96 — educational toy, not a generator), research prototypes at DTU and University of Wyoming (lab only)"
+    },
+    "why_better": "Organic Rankine Cycle engines need 150°C+, Stirling engines need tight seals and high ΔT. This Curie wheel runs on 50°C water — solar thermal collectors, geothermal, car radiators, industrial waste water. No working fluids, no seals, no high pressures. $294 BOM vs $2,000+ for a low-temperature Stirling. Literature shows 5-20% of Carnot efficiency achievable. At 70°C/20°C, expect 50-200mW output — enough to power IoT sensors or trickle-charge a battery from free waste heat.",
+    "grid_insight": "'Recipient boundary' (push only one person) maps to the single generator coil. 'Agent boundary' (only one agent) maps to the single heat source. 'Time point boundary' (only at that one moment) maps to the abrupt magnetic transition at Curie temperature — power is generated only during that sharp phase change."
+  },
+  {
+    "id": "physics_04",
+    "title": "Bistable Snap-Through Piezoelectric Floor Tile Harvester",
+    "morphological_grid_inspiration": "Row 7 (action identity — perform the same push again) + row 44 (frequency aggregation — push them all in one go) + row 19 (instrument aggregation — push with both hands as one). The snap-through action stores elastic energy slowly and releases it all at once — 'aggregation of force into a single pulse'.",
+    "description": "A low-cost energy-harvesting floor tile that uses a bistable snap-through mechanism to convert footstep pressure into a high-voltage electrical pulse. A pre-curved PVC dome (reverse of a 'clicker' toy) sits under a 1cm-thick wooden tile. When stepped on, the dome suddenly snaps to its opposite curvature, violently straining a lead zirconate titanate (PZT) piezoelectric patch bonded to its surface. The rapid strain reversal generates a 50-200V pulse, captured by a rectifier. As weight lifts, the dome snaps back, generating a second pulse. One footstep = two high-voltage pulses. Unlike electromagnetic floor tiles (Pavegen: $500+/tile), this costs under $15/tile and works with standard PZT patches ($3-5 each).",
+    "build_plan": [
+      "Week 1: Source PZT piezoelectric patches (27mm×20mm, ~$5 each, 10-pack from DigiKey ~$35). Obtain pre-curved PVC domes (100mm diameter, ~$2 each, from hobby stores — used as 'snap caps' for airsoft or make by thermoforming PVC sheet over a mold).",
+      "Week 2: Bond PZT patches to dome surfaces with epoxy. Wire in parallel with Kapton-insulated leads. Mount dome between two 12mm plywood tiles (300mm×300mm) with rubber spacers to control deflection. Add foam return spring to lift tile after compression.",
+      "Week 3: Build power conditioning — full-wave rectifier bridge (DB107, ~$2), 100µF 250V film capacitor (~$4), buck converter (to drop 50-200V down to 5V, use LT8301 flyback, ~$8). Add supercapacitor storage bank (5F, 5.5V, ~$6).",
+      "Week 4: Test with controlled footstep loading. Measure voltage/energy per step. Compare with and without dome (flat PZT alone). Iterate dome curvature and thickness for optimal snap-through energy. Power a BLE temperature sensor beacon."
+    ],
+    "components": [
+      "PZT piezoelectric patches (10 pcs) — $35",
+      "PVC sheet 1mm for thermoformed domes — $5",
+      "Plywood 12mm 300×300mm (2 sheets) — $8",
+      "DB107 bridge rectifier — $2",
+      "100µF 250V film capacitor — $4",
+      "LT8301 flyback converter IC + passives — $8",
+      "5F 5.5V supercapacitor — $6",
+      "Foam sheet (return spring) — $3",
+      "Kapton tape, epoxy, wires — $8"
+    ],
+    "estimated_cost": 79,
+    "estimated_time_days": 21,
+    "commercial_verification": {
+      "search_query": "bistable snap-through piezoelectric floor tile energy harvesting commercial product",
+      "findings": "No commercial piezoelectric snap-through floor tile exists for energy harvesting. Pavegen is the dominant kinetic floor tile company — they use electromagnetic induction (copper coils + magnets), not piezoelectric snap-through, and their tiles cost $500-2,000 each. Energy Floors (Netherlands) also uses electromagnetic technology. Research papers on snap-through piezoelectric harvesting (Energy Conversion & Management 2021, MDPI 2024) are all academic. A 2024 paper shows 246mW from a piezoelectric floor tile with 10W cost of $10.20 — but no commercial product exists. This specific dome-snap architecture is uncommercialized.",
+      "commercial_product_exists": false,
+      "closest_existing": "Pavegen electromagnetic floor tiles ($500-2,000/tile, industrial scale), research paper tile with 246mW at $10.20 cost (lab prototype only)"
+    },
+    "why_better": "Pavegen tiles cost $500-2,000 per unit and use complex electromagnetic generators. This snap-through piezoelectric tile costs $79 total and uses $5 PZT patches — 10-25x cheaper. The bistable mechanism solves the fundamental piezoelectric harvesting problem: slow foot pressure produces low voltage from direct piezo strain. Snap-through stores elastic energy then releases it in milliseconds, achieving high strain rates even from slow footsteps, doubling voltage output vs direct compression. Two pulses per footstep (snap + snap-back) means double the energy. Perfect for DIY home, school, or off-grid cabin installations.",
+    "grid_insight": "'Action identity' (perform the same push again) maps to producing identical snap pulses every time. 'Frequency aggregation' (push them all in one go) maps to storing many footstep energies into one supercapacitor. 'Instrument aggregation' (push with both hands as one) maps to the dome concentrating distributed foot pressure into a single sudden strain event."
+  },
+  {
+    "id": "physics_05",
+    "title": "Bimetal-Piezoelectric Thermal Oscillator (Tick-Tock Heat Harvester)",
+    "morphological_grid_inspiration": "Row 36 (time point count — push at one moment) + row 42 (frequency identity — push at the same interval) + row 47 (duration identity — push for the same length of time). The bimetal strip oscillates at a fixed period determined by its thermal time constant, creating perfectly timed electrical pulses — a metronome powered by heat.",
+    "description": "A self-oscillating thermal energy harvester that converts steady heat flow into periodic electrical pulses using no active electronics. A bimetallic strip (from a thermostat) is placed between a hot surface and ambient air. When heated, the strip bends until it contacts a cold surface or snaps past a threshold, cooling rapidly and snapping back. This snap action strikes a piezoelectric cantilever beam, generating a voltage pulse. The oscillator runs continuously without any external trigger — it is a true heat-powered relaxation oscillator that directly produces electricity. A single device produces ~50µJ per snap at ~0.3-1Hz, enough to trickle-charge a capacitor and periodically transmit a wireless sensor reading. Arrays scale linearly.",
+    "build_plan": [
+      "Week 1: Source bimetallic strips (e.g., Honeywell 200°F snap-disc thermostat elements, $2 each, 10-pack from McMaster-Carr ~$15). Piezoelectric cantilever buzzers (12mm, $1 each, 10-pack ~$8).",
+      "Week 2: Build test rig — hot plate set to 80°C. Mount bimetal disc in spring-loaded brass housing so it snaps against a piezoelectric buzzer element on the 'cold' side. Adjust gap distance to control oscillation frequency. Add cold-side heat sink (small aluminum fin, ~$3).",
+      "Week 3: Build power conditioning — low-leakage diode (BAT54) to storage capacitor (1000µF, $2). For higher voltage, bridge 4 piezo elements in series. Add 3.3V LDO (TPS70933, $2) and nano-timer to periodically light an LED.",
+      "Week 4: Characterize energy per snap vs. temperature delta. Measure oscillation frequency stability over 24h. Test powering an nRF24L01+ wireless transmitter sending a 'tick' signal every ~30s. Compare arrays of 1, 2, 4 parallel elements."
+    ],
+    "components": [
+      "Snap-disc bimetallic thermostats (10 pcs) — $15",
+      "Piezoelectric buzzer elements (12mm, 10 pcs) — $8",
+      "Brass sheet for contact housing — $5",
+      "Aluminum heat sink fin 50×50mm — $3",
+      "BAT54 Schottky diodes (10 pcs) — $3",
+      "1000µF 16V capacitor — $2",
+      "TPS70933 3.3V LDO — $2",
+      "nRF24L01+ wireless module — $3",
+      "Hot plate heat source — reuse",
+      "Hardware — $5"
+    ],
+    "estimated_cost": 46,
+    "estimated_time_days": 21,
+    "commercial_verification": {
+      "search_query": "bimetal piezoelectric thermal oscillator heat engine commercial product",
+      "findings": "No commercial product combines bimetallic snap-action with piezoelectric energy harvesting. Imagesco sells a Nitinol Heat Engine ($65.95) and Curie Heat Engine ($35.96) as educational kits, but these use shape-memory wire or nickel wire, not bimetal + piezo. The nitinol engine produces rotation, not electrical output. The thermoacoustic Stirling approach has DIY projects (YouTube) but no commercial generators. Research papers (Springer 2024 on SMA heat engines, ARPA-E Nitinol engine program) are all lab research. A combined bimetal-piezo oscillator for power generation is entirely uncommercialized — the closest are snap-disc thermostat sensors (mechanical switch only, no energy harvesting).",
+      "commercial_product_exists": false,
+      "closest_existing": "Imagesco Nitinol Heat Engine kit ($65.95) and Curie Heat Engine kit ($35.96) — both educational demos producing rotation, not electricity. Snap-disc thermostats (Honeywell, Elmwood) — switching only, no generation."
+    },
+    "why_better": "Thermoelectric generators (TEGs) need expensive semiconductor materials ($50-200+/module) and provide continuous low voltage (<1V) requiring boost converters. This bimetal-piezo approach costs under $50, generates high-voltage pulses (20-100V) directly from the piezo element — no boost needed. Unlike TEGs which need active cooling to maintain a gradient, this works passively with any warm surface 30-100°C above ambient. The relaxation oscillator self-starts and self-regulates — zero electronics required for the mechanical oscillation. Ideal for stove tops, radiator pipes, solar water heaters, and engine blocks. Arrays of 10 units would cost <$200 and could generate enough energy for wireless sensor networks.",
+    "grid_insight": "'Time point count' (push at one moment) maps to the instantaneous snap event. 'Frequency identity' (push at the same interval) maps to the constant oscillation period set by thermal time constants. 'Duration identity' (push for the same length of time) maps to consistent snap duration from identical mechanical geometry each cycle."
+  }
+]

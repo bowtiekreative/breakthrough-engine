@@ -1,0 +1,728 @@
+{
+  "generated_at": "2026-08-22 08:54 UTC",
+  "total_ideas": 32,
+  "total_domains": 7,
+  "domains": {
+    "saas": {
+      "name": "SaaS & Software",
+      "ideas": [
+        {
+          "title": "LintLens \u2014 Learn Code Quality One Rule at a Time",
+          "description": "An interactive SaaS platform that teaches developers to understand and apply linting rules \u2014 one rule at a time. Upload a code snippet or connect a GitHub repo, and LintLens surfaces violations for a single lint rule (e.g., 'no-unused-vars' or 'cyclomatic-complexity > 10'), explains exactly why the rule exists with a clear plain-English explanation, shows a before/after fix, and lets the user practice fixing similar violations interactively in-browser. Progressively unlocks harder rules as the user masters each one. Includes daily 'Rule of the Day' challenges. Think of it as Duolingo for code quality.",
+          "target_users": "Junior developers, bootcamp graduates, self-taught programmers, CS students, and engineering teams onboarding new hires who need to learn a team's coding standards.",
+          "build_cost_estimate": "$3,800",
+          "time_to_mvp_days": 21,
+          "novelty_score": 9,
+          "blue_ocean_score": 8,
+          "web_research_summary": "CLI tools like eslint-nibble and eslint-interactive let devs fix one rule at a time but require existing linting knowledge. Codetrain.ai is a Socratic code tutor but covers general coding, not lint rules specifically. Flintable is a lint-rule playground (test rules on code) but not a teaching platform with progress tracking. No hosted SaaS exists that teaches lint/static-analysis rules interactively with gamification, rule-of-the-day challenges, and progressive unlocking. The market space is empty: linters are powerful tools most juniors find intimidating, and no product bridges this onboarding gap.",
+          "why_better": "Existing tools assume you already know what a linter is and why each rule matters. LintLens flips this: each rule is a learning objective with explanation, practice, and mastery tracking. Unlike reading ESLint docs or blog posts, LintLens is interactive \u2014 users write code to pass each rule, not just read about it. Teams can onboard juniors to their custom ruleset in days instead of weeks of code review nagging. No other product combines lint-rule pedagogy with interactive practice and progress gamification."
+        },
+        {
+          "title": "CodePulse \u2014 Your Daily One-Metric Code Health Email",
+          "description": "A dead-simple SaaS that connects to a developer's GitHub/GitLab repos and sends ONE email per day with exactly ONE code health metric (e.g., 'Your test coverage dropped 2% in src/utils'), a one-sentence explanation of why it matters, and one actionable suggestion ('Add tests for the new validate() function'). No dashboard, no charts, no noise. Users can set their preferred metric focus (coverage, complexity, duplication, dependency age, etc.) and get a 30-second daily read that keeps code health trending in the right direction. Think 'Less Accounting for code quality.'",
+          "target_users": "Solo developers, indie hackers, open-source maintainers, and small engineering teams (2-15 people) who want to track code quality but don't want another dashboard to babysit.",
+          "build_cost_estimate": "$2,500",
+          "time_to_mvp_days": 14,
+          "novelty_score": 8,
+          "blue_ocean_score": 9,
+          "web_research_summary": "GitDailies, Gitmore, GitDigest, and Gitrecap all send daily/weekly team digests with PR summaries, standup replacements, and DORA metrics \u2014 but they target engineering managers with comprehensive reports (multiple metrics, graphs, team analytics). Inkode and CodeScene provide code health scores with dashboards. No existing tool strips it down to ONE metric per day in a simple email format for individual developers. This minimalist approach (one data point, no login-to-dashboard required) is an unserved niche.",
+          "why_better": "Existing code-quality tools overwhelm developers with dashboards, charts, and multi-metric reports that require active monitoring. CodePulse does the opposite: zero UI, zero dashboard, one email per day with exactly one insight. It's designed for developers who know they should care about code quality but won't open another dashboard. The 'one metric per email' constraint forces prioritization \u2014 it only surfaces the most important signal each day, the same way 'Less Accounting' succeeded by being simpler than QuickBooks for solo operators."
+        },
+        {
+          "title": "API Report Card \u2014 Enter One URL, Get a Full Diagnostic",
+          "description": "A single-purpose SaaS: paste any API endpoint URL and get a comprehensive, beautifully formatted report card covering: response time (p50/p95/p99 over the last hour via periodic probes from multiple regions), status code distribution, schema validation against OpenAPI (if provided), security header scan (CORS, CSP, HSTS), TLS certificate health and expiry, rate limit headers, data size profiling, and uptime over 7/30 days. Everything from ONE URL. You can bookmark a URL to get a daily 'grade' emailed. Designed for developers evaluating third-party APIs or debugging their own endpoints without setting up full monitoring stacks.",
+          "target_users": "Backend developers evaluating third-party APIs, frontend devs debugging API integration, indie hackers checking their own endpoints, and technical due diligence for API procurement.",
+          "build_cost_estimate": "$4,200",
+          "time_to_mvp_days": 25,
+          "novelty_score": 8,
+          "blue_ocean_score": 7,
+          "web_research_summary": "Uptime monitoring tools (Uptime Kuma, TinyPulse, Ping-and-Ding, StatusCake) focus on 'is it up?' with alerts. Load testing tools (k6, wrk, Vegeta) focus on raw throughput. API testing platforms (Postman, Insomnia) require configuring collections. Diagnostic tools like Pingdom or Check-host focus on single-region ping checks. No existing product combines multi-region latency, schema validation, security headers, TLS health, and uptime into one 'paste URL, get a grade' experience. Debugging an API currently requires 3-5 different tools (pingdom for latency, SSL Labs for cert, securityheaders.com for headers, a linter for schema). API Report Card merges all of these into one URL submission.",
+          "why_better": "Currently, checking an API endpoint's health, security, and performance requires jumping between 5+ separate tools (Pingdom, SSL Labs, SecurityHeaders.com, an OpenAPI linter, and your browser's network tab). API Report Card consolidates all diagnostics into one 'paste URL, get a grade' flow \u2014 like a credit report but for APIs. It's designed for the 'I just want to check this endpoint' use case that happens dozens of times a week but has no efficient tool today. Third-party API evaluation (e.g., 'should we use this weather API?') has no standardized diagnostic tool at all."
+        },
+        {
+          "title": "MarketPulse \u2014 One-Country Go-to-Market Readiness",
+          "description": "A guided SaaS for SaaS founders expanding internationally \u2014 but ONE country at a time. Pick a target country (e.g., Germany, Japan, Brazil) and MarketPulse gives you a tailored 40-item checklist covering: legal/compliance (GDPR variants, data residency, local e-signature laws), payments (popular local processors, tax registration needs), localization depth (UI, currency, date formatting, color taboos), support channels (which chat apps are dominant), marketing do's/don'ts (cultural pitfalls, competitor landscape), and hosting/data-sovereignty requirements. Each item has a status (not started / in progress / done), linked resources (official government pages, local processor docs), and a country-specific knowledge base. Think of it as 'Stripe Atlas for entering one new country.'",
+          "target_users": "SaaS founders (1-20 person teams) expanding from their home market into their first international country; solo founders launching region-specific products.",
+          "build_cost_estimate": "$4,500",
+          "time_to_mvp_days": 28,
+          "novelty_score": 9,
+          "blue_ocean_score": 9,
+          "web_research_summary": "Localization platforms (Phrase, XTM, Lokalise) focus on translation workflows and i18n integration. Compliance tools (OneTrust, DataGrail, Cookiebot) focus on privacy/consent \u2014 not go-to-market readiness. General launch checklists (GetLaunchList, StartupLaunchStrategy) are static, not country-specific, and don't adapt to regulatory nuance. Paddle/Stripe handle cross-border payments but nothing else. Playroll/EOR platforms handle hiring but not product launch readiness. No existing SaaS helps a founder answer 'what do I need to do to launch in Germany specifically?' \u2014 this requires piecing together info from 5-10 blog posts, government websites, and local experts. MarketPulse makes this a guided step-by-step flow.",
+          "why_better": "International expansion is currently researched ad-hoc: reading 15 blog posts, checking government websites, asking other founders, and still missing things. MarketPulse replaces all of that with one guided checklist per country that's researched and curated for each market. Unlike general launch checklists or translation tools that assume you've already figured out the hard part (compliance, payments, culture), MarketPulse starts from scratch with country-specific intelligence. Each country's checklist is a 'turnkey' playbook no other product offers."
+        },
+        {
+          "title": "CopyShield \u2014 Paste Marketing Copy, Check Regulatory Compliance",
+          "description": "A lightweight SaaS for marketing teams in regulated industries (health/wellness, supplements, financial services, SaaS). Paste any marketing copy \u2014 landing page headline, email subject line, social post, or ad creative \u2014 and CopyShield checks it against regulatory guidelines for your industry and target market (FDA claims rules for supplements, SEC/finra rules for fintech, GDPR consent language for privacy claims, ASA/CAP rules for UK ads, etc.). Returns a pass/warn/fail with specific rule citations and suggested rewrites. No setup, no integration \u2014 just paste and check. Includes a library of 'pre-approved phrases' per industry/region that can be used without legal review.",
+          "target_users": "Marketing managers at health/wellness startups, fintech marketing teams, supplement brands, SaaS companies with compliance-sensitive messaging, freelancers writing copy for regulated clients.",
+          "build_cost_estimate": "$3,200",
+          "time_to_mvp_days": 18,
+          "novelty_score": 7,
+          "blue_ocean_score": 8,
+          "web_research_summary": "AuditSocials checks ad copy for platform policy flags (Meta, Google). FDA label checkers exist for product labels but not marketing copy. OneTrust/ComplyJet/Metomic handle enterprise GDPR/privacy compliance but not marketing copy review. ClauseGuard/ClauseCheck handle contracts, not marketing. No existing tool lets you paste a marketing line and check it against FDA/SEC/FINRA/ASA regulatory rules. Marketing teams in regulated industries currently rely on expensive legal review ($200-500/hour) or institutional knowledge. A self-serve 'paste and check' tool at SaaS prices is an unfilled gap \u2014 especially for startups that can't afford dedicated compliance counsel.",
+          "why_better": "Currently, a wellness brand's marketing team either sends every headline to legal (hours/days of delay, high cost) or self-reviews using tribal knowledge and spreadsheets. CopyShield makes compliance instant and affordable: paste copy, see which specific FDA/SEC/FINRA/ASA rules it might violate, plus get compliant alternatives. Unlike enterprise compliance platforms that are purpose-built for legal teams, CopyShield is built for marketers who just want a 'green light' before hitting publish. The 'pre-approved phrase library' means teams build a reusable asset over time, reducing legal bottlenecks dramatically. No competitor combines multi-regulator marketing copy checking with a simple paste-and-go UX."
+        }
+      ],
+      "count": 5
+    },
+    "brain": {
+      "name": "Brain Hacking & Neural Tech",
+      "ideas": [
+        {
+          "title": "Glycemic Brain State Router",
+          "description": "An app that connects to an over-the-counter continuous glucose monitor (CGM) like Dexcom Stelo or Abbott Lingo via their developer APIs, reads real-time glucose trends, and AUTOMATICALLY triggers targeted brain entrainment sessions when it detects metabolic states predictive of cognitive decline. When glucose drops rapidly (impending brain fog), the system plays an isochronic tone protocol at alpha/theta frequencies (~6-10 Hz) to stabilize cognitive state. When glucose is stable and optimal, it plays a beta/gamma protocol (~14-40 Hz) for peak focus. The entrainment is delivered through standard headphones or bone conduction transducers. No existing product closes this loop \u2014 CGMs currently just display data for manual interpretation, and entrainment apps are static/open-loop.",
+          "target_users": "Knowledge workers, biohackers, remote professionals, students, people with glucose variability who experience afternoon mental crashes",
+          "build_cost_estimate": "$89-200 (CGM subscription already ~$89/mo; software development ~$0-100 in API fees; no additional hardware needed for users who already own headphones)",
+          "time_to_mvp_days": 14,
+          "novelty_score": 9,
+          "blue_ocean_score": 9,
+          "web_research_summary": "CGMs have exploded: Dexcom Stelo and Abbott Lingo are now OTC without prescription (~$89-99/month). The Dexcom API (OAuth 2.0, HealthKit integration) provides glucose trend data. Brain entrainment is well-established: dozens of apps (Brain.fm, BrainTap, MelodiaSync) and research papers confirm isochronic tones and binaural beats produce frequency-following responses. However, NO existing product connects CGM data to automatic brain entrainment protocol switching. MelodiaSync uses EEG (not CGM). Current CGM apps (Levels, Nutrisense, January AI) provide only metabolic analytics, food logging, and pattern recognition \u2014 no brain state intervention. The closed-loop between metabolic data and neural entrainment is entirely unexplored commercially. Clinical research (Nature Medicine 2023, 665 participants) shows 25% of healthy adults have significant glucose spikes they're unaware of, confirming the market need.",
+          "why_better": "Existing solutions require manual intervention: you see your glucose is low on a dashboard, then you manually decide to rest or take a break. This system automates the intervention \u2014 it catches the cognitive dip before you consciously notice it and applies a precisely-timed neural entrainment protocol to maintain cognitive performance. It's proactive rather than reactive. Existing entrainment apps are blind to your metabolic state and deliver the same protocol regardless of whether you're crashing or cruising. This adapts in real-time to your actual biological state."
+        },
+        {
+          "title": "TypoLock \u2014 Haptic Cognitive Reset Loop",
+          "description": "A desktop app (macOS/Windows/Chrome extension) that passively monitors keystroke dynamics \u2014 inter-key interval, key hold time, error rate, WPM variance, pause frequency \u2014 and compares them against your personal baseline to detect cognitive fatigue in real-time. When the fatigue score crosses a threshold (e.g., typing speed drops 40%+ from baseline, error rate doubles, pauses lengthen), the system sends a precisely patterned rhythmic haptic vibration to a paired smartwatch or fitness band (Apple Watch via Core Haptics, or Garmin via vibration API). The haptic pattern is designed at beta-range frequency (~14-20 Hz) to stimulate alertness and 'reset' the attentional state \u2014 essentially a non-pharmacological cognitive jump-start triggered by your own typing degradation. Think of it as a closed-loop biofeedback system where your keyboard is the sensor and your watch is the actuator.",
+          "target_users": "Programmers, writers, data analysts, knowledge workers spending 6+ hours/day typing, people prone to afternoon focus crashes, remote workers",
+          "build_cost_estimate": "$0 (pure software: ~$0 for development tools, Chrome extension APIs are free, Apple Watch Core Haptics API is free; users need existing laptop + smartwatch they likely already own)",
+          "time_to_mvp_days": 10,
+          "novelty_score": 8,
+          "blue_ocean_score": 9,
+          "web_research_summary": "Keystroke-based cognitive fatigue detection is well-researched: 2026 papers show ML models achieving 73-91% accuracy using typing features (SVM, Random Forest, Neural Networks). Products like Sarenica Desktop and Face-Value Chrome extension detect fatigue from typing metrics. BiAffect tracks mental health via keystroke dynamics. However, EVERY existing product is detection-only \u2014 they show a dashboard, a score, or a banner alert. NONE closes the loop with an active haptic intervention. Fatigue Science's ReadiWatch vibrates for industrial fatigue alerts but doesn't use keystroke sensing. Apple Watch Core Haptics API allows custom programmable vibration patterns at any frequency/rhythm. The specific combination of (1) keystroke fatigue detection \u2192 (2) frequency-specific haptic reset on smartwatch \u2192 (3) closed-loop adaptive timing has zero consumer products on the market. Academic paper 'Closed-Loop Rhythmic Haptic Biofeedback via Smartwatch' (2026, YouTube) demonstrates the concept exists in research but not as a commercial app.",
+          "why_better": "Existing fatigue trackers just tell you you're tired (passive data). This actively intervenes. It makes your smartwatch a cognitive performance actuator, not just a fitness tracker. The haptic pattern is designed at neural-entrainment-relevant frequencies (not just a generic buzz) to actually shift brain state. It's completely passive sensing \u2014 you just type normally, no wearables to charge or put on (beyond your watch), no daily calibration needed, no EEG cap. The loop is tighter than any existing product: fatigue detection \u2192 intervention happens in seconds rather than requiring a 10-minute meditation break."
+        },
+        {
+          "title": "Subvocal Focus Necklace",
+          "description": "A wearable pendant worn on a necklace that places a small bone conduction transducer against the collarbone or sternum, delivering inaudible isochronic tone pulses at beta/gamma frequencies (~14-40 Hz) for sustained daytime focus. The device runs on an ESP32 with a bone conduction speaker, LiPo battery, and Bluetooth control from a phone app. Unlike over-ear headphones that are isolating, uncomfortable for long wear, and socially conspicuous, this is worn as jewelry and conducts sound through the skeleton directly to the cochlea \u2014 the wearer feels a subtle vibration rather than hearing audible tones. The entrainment effect still occurs because the auditory nerve is stimulated via bone conduction. Users can wear it all day without anyone knowing they're running a brain entrainment protocol. Different frequency presets (Focus 20 Hz, Calm 10 Hz, Energy 40 Hz) are selectable via a simple phone app. No existing bone conduction device is designed for daytime cognitive enhancement as a wearable \u2014 existing bone conduction is either in headphones (Shokz), sleep pillows (Sonopeace), or fitness wearables that use haptic vibration (Apollo Neuro) rather than actual auditory-frequency bone conduction.",
+          "target_users": "Office workers who can't wear headphones, people in open-plan offices, students in libraries, anyone who wants discreet cognitive enhancement, neurodivergent individuals (ADHD) needing sustained focus support",
+          "build_cost_estimate": "$50-400 (prototype: ESP32 ~$8, bone conduction transducer ~$15-40, LiPo battery ~$10, 3D printed case ~$5, charging circuit ~$5 = ~$43-83 in parts; refined batch of 50 units ~$15-20/unit in parts + assembly)",
+          "time_to_mvp_days": 7,
+          "novelty_score": 9,
+          "blue_ocean_score": 8,
+          "web_research_summary": "Bone conduction technology is mature: Shokz headphones ($100-200), Sonopeace sleep device ($149), Spatial Sleep headband. Apollo Neuro ($349-448) uses haptic vibration (not bone conduction sound) \u2014 it vibrates at low frequencies to stimulate the vagus nerve. BrainTap and other entrainment devices use headphones or goggles. NO product exists as a wearable bone conduction NECKLACE/PENDANT for daytime isochronic entrainment. The neck/sternum placement for bone conduction is known to work (Apollo's placement guidance: 'place near a bone like your sternum'). The key insight: bone conduction transducers can deliver isochronic tones through the skeleton without audible sound leakage, making entrainment discrete and socially acceptable. The form factor is completely different from existing brain entrainment hardware (which requires headphones, goggles, or pillow devices) and from existing bone conduction wearables (which are either headphones or sleep devices).",
+          "why_better": "Existing focus devices require headphones (socially isolating, uncomfortable for 8+ hours), goggles (BrainTap, Enkidu \u2014 visually conspicuous), or are limited to sleep use (Sonopeace). Apollo Neuro uses non-auditory haptic vibration which has weaker entrainment evidence than isochronic tones. This combines: (1) the well-validated entrainment mechanism of isochronic tones, (2) the discreetness of bone conduction through jewelry, (3) all-day wearability with no ear fatigue. It's the first brain entrainment device you can wear to a meeting, a dinner, or a library without anyone noticing, while running a scientifically-validated neural entrainment protocol. Build cost is an order of magnitude cheaper than Apollo Neuro or BrainTap."
+        },
+        {
+          "title": "HRV Nootropic Compass",
+          "description": "A mobile app that integrates with Apple Health / Google Fit / Oura / Whoop to read your real-time heart rate variability (HRV) and resting heart rate trends, then provides personalized, dynamically-adjusted recommendations on when to take specific nootropics and supplements for peak cognitive effect. The core insight: stimulant nootropics (caffeine, L-theanine, phenylpiracetam, modafinil) are more effective when your parasympathetic nervous system is dominant (high HRV), while adaptogens (ashwagandha, rhodiola, bacopa) work better during recovery phases (low HRV, high stress load). The app learns your personal HRV patterns and suggests: 'Your HRV is 15% above baseline \u2014 optimal window for your focus stack in the next 30 minutes' or 'HRV is dropping \u2014 delay caffeine and prioritize adaptogens + hydration.' No existing nootropic scheduler app uses live biometric data. Current apps (Nootropic Timing, Habitbox, supplement trackers) use static schedules based on time-of-day only, ignoring your actual nervous system state.",
+          "target_users": "Nootropic users, biohackers, supplement stackers, quantified-self enthusiasts, people managing ADHD or cognitive fatigue with supplements, performance optimizers",
+          "build_cost_estimate": "$0-500 (pure software: iOS/Android app development, HealthKit/Google Fit API integration \u2014 all free; optional cloud backend ~$20/month)",
+          "time_to_mvp_days": 21,
+          "novelty_score": 7,
+          "blue_ocean_score": 8,
+          "web_research_summary": "Nootropic timing advice exists as static guides (FocusPouches, Mind Lab Pro, Dialed In Nootropics \u2014 all article-based). Supplement tracker apps exist (HabitBox, MyFitnessPal) but track adherence, not timing optimization. An app called 'Nootropic Timing' exists on the App Store (built by a Reddit user) but uses a static schedule based on time-of-day and fixed half-life calculations \u2014 no biometric integration. HRV apps are numerous (Elite HRV, HRV4Training, Kubios, Athlytic, 59 Breaths) but focus on recovery/stress tracking, not supplement timing. The concept of 'supplements talking to wearables' appears in industry articles (Pharmacenter 2025) describing the future trend conceptually, but no shipping product implements it. Wearable data is accessible via HealthKit (Apple), Google Fit, and Oura/Whoop APIs. The gap: no product maps HRV state to optimal nootropic timing in real-time, despite the underlying physiology being well-understood (sympathetic vs parasympathetic dominance affects absorption, metabolism, and subjective response to stimulants and adaptogens).",
+          "why_better": "Existing nootropic timing is guesswork \u2014 taking caffeine at 9 AM because 'that's when I drink coffee.' But if your HRV is low (sympathetic overdrive), caffeine adds stress rather than clean energy. This adjusts recommendations to your actual nervous system state in real-time. It's the difference between following a static bus schedule vs having a real-time GPS that reroutes based on traffic. The adaptogen insights are particularly novel: most people take ashwagandha at arbitrary times, but it's most effective during low-HRV recovery windows. No existing supplement app or nootropic tool considers this. It also costs nothing beyond the wearables most users already own."
+        }
+      ],
+      "count": 4
+    },
+    "crypto": {
+      "name": "Crypto & Decryption",
+      "ideas": [
+        {
+          "id": "crypto-001",
+          "name": "BoundedDecrypt \u2014 N-Time Decryption Ciphertext Tool",
+          "grid_inspiration": {
+            "primary_slot": "Instrument & Frequency",
+            "primary_sense": "Count & Boundary",
+            "grid_example": "push with one hand (instrument count), push at most once a day (frequency boundary)",
+            "insight": "What if a ciphertext could only be decrypted N times before it self-destructs? Grid's 'Boundary' and 'Count' senses applied to decryption operations."
+          },
+          "description": "A desktop CLI/GUI tool that encrypts files such that they can be decrypted only a user-specified number of times (e.g., exactly 3 times, or at most 5 times). After the limit is reached, the ciphertext becomes permanently undecryptable. Unlike existing 'read-once' web services (EncryptedNote, Firefox Send), BoundedDecrypt works fully offline on local files using a novel technique: the encryption envelope contains N encrypted copies of the key, each wrapped in a separate layer. On each decrypt, one layer is consumed and the ciphertext is re-encrypted with N-1 remaining layers. The re-encryption is enforced in a lightweight WebAssembly sandbox that the tool ships, making it impractical to skip the counter without reverse-engineering the Wasm bytecode. No TPM, no cloud server, no smart contract required.",
+          "implementation_approach": {
+            "language": "Python + Rust (Wasm sandbox for counter enforcement)",
+            "architecture": "Each ciphertext file has a header with N encrypted AES-256 key slots. On decrypt, the tool loads 1 key slot, decrypts the file, then rewrites the ciphertext with N-1 remaining slots and a fresh random salt. The Wasm module validates the monotonic counter and refuses to emit the next key if the counter is exhausted. A Tauri frontend wraps it for cross-platform GUI.",
+            "key_technique": "Consumption chain: each decryption reveals one key slot, then all remaining slots are re-encrypted under a fresh ephemeral key whose only copy exists inside the consumed slot. Once all slots are consumed, no key material exists anywhere to reconstruct.",
+            "mvp_steps": [
+              "Week 1: Core Python prototype with PyCryptodome \u2014 encrypt N copies of the key, decrypt + re-encrypt with N-1 on each call",
+              "Week 2: Replace counter logic with Wasm sandbox (wasmtime-py) so counter can't be memory-sniffed",
+              "Week 3: CLI tool + file format spec + tests",
+              "Week 4: Cross-platform GUI (Tauri) + documentation"
+            ]
+          },
+          "cost_estimate": {
+            "build_cost": "$800 (Wasm tooling, Tauri dev setup, minimal cloud CI)",
+            "build_time": "28 days",
+            "run_cost": "$0/month \u2014 fully offline, no server dependency"
+          },
+          "verification": {
+            "searches_performed": [
+              "bounded-decryption count limited decrypt software TEE enclave 'decrypt N times'",
+              "bounded-use encryption 'counter' decryption limit software only offline tool",
+              "one-time programs made practical (Concordia paper)"
+            ],
+            "existing_competition": "EncryptedNote.com (web-only, server-dependent, read-once notes but not files). Virtual Monotonic Counters (2006 MIT/TPM paper, requires TPM hardware). Eve Online BPC concept (game-only). 'One-time programs' (Goldwasser et al, pure theory / hardware OTM patents). No existing downloadable tool for bounded-decryption of local files.",
+            "blue_ocean_status": "VERIFIED \u2014 no free/offline desktop tool exists for n-time bounded file decryption. Academic literature confirms 'cryptography alone cannot solve this' \u2014 we solve it with Wasm sandbox enforcement + consumption chain, making it practically difficult (not theoretically impossible) to bypass."
+          },
+          "why_better": "Existing approaches require TPM hardware, cloud servers, or are theoretical. BoundedDecrypt is $0 cloud cost, fully offline, works on any OS, and the Wasm sandbox raises the effort-to-bypass dramatically above the value of any single encrypted file (casual adversary model). Perfect for: sending encrypted contractor agreements (they decrypt exactly once), limited-trial software licenses, audit-proof document distribution."
+        },
+        {
+          "id": "crypto-002",
+          "name": "PolyCipher \u2014 Multi-Channel Key Splitting (QR + Sound + NFC)",
+          "grid_inspiration": {
+            "primary_slot": "Instrument & Place",
+            "primary_sense": "Aggregation & Selection",
+            "grid_example": "push with both hands as one (instrument aggregation), push in one of the spots (place selection)",
+            "insight": "What if a decryption key required combining shares from physically different sensory channels? QR code, ultrasonic audio burst, and NFC tap \u2014 each carrying one Shamir share, threshold=2. Aggregation of different instruments."
+          },
+          "description": "A mobile-first app that lets a user split any encryption key (or seed phrase, password, document key) into 3+ shares, each delivered through a different physical channel: (1) QR code on screen, (2) high-frequency audio burst (18-20 kHz) played through speaker and recorded by recipient, (3) NFC tag written via phone tap. To decrypt, the recipient must present any 2-of-3 shares from different channels \u2014 e.g., scan the QR + tap an NFC tag. Each channel is immune to the others' attack surface: audio can't be photographed, QR can't be recorded by microphone, NFC can't be captured by camera. This prevents single-vector compromise (shoulder-surfing the QR, mic-sniffing the audio).",
+          "implementation_approach": {
+            "language": "Kotlin (Android) + Swift (iOS) + Go (CLI)",
+            "architecture": "AES-256 key \u2192 Shamir Secret Sharing (3 shares, threshold 2) \u2192 each share encoded on a different physical layer. QR: standard QR code. Audio: OFDM-modulated tones at 18-20 kHz (inaudible to most adults) containing the share, played from speaker. NFC: standard NDEF record on NTAG215. Recovery requires the app to capture 2 of 3. Using libnfc for NFC, ZXing for QR, and a lightweight OFDM audio modem for ultrasonic.",
+            "key_technique": "Cross-channel diversity: an attacker who photographs your screen gets only 1 share (insufficient). An attacker who records audio gets only 1 share. An attacker who physically steals your NFC tag gets only 1 share. No single channel gives enough information. The ultrasonic audio uses frequency-shift keying with CRC32 integrity so ambient noise doesn't corrupt it.",
+            "mvp_steps": [
+              "Week 1: Go CLI for Shamir split + reconstruct with dummy channel outputs",
+              "Week 2-3: Android app with QR scan + NFC read/write + audio ultrasonic modem (WebRTC Audio API)",
+              "Week 4: Cross-channel combine logic, tests, UX polish"
+            ]
+          },
+          "cost_estimate": {
+            "build_cost": "$2,500 (NFC tags $30, dev licenses $0, cross-platform tooling)",
+            "build_time": "28 days",
+            "run_cost": "$0/month \u2014 fully offline, no server"
+          },
+          "verification": {
+            "searches_performed": [
+              "Shamir secret sharing QR code PDF tool desktop",
+              "multi-channel key split QR sound NFC combined decryption",
+              "seQRets app Shamir QR (found: QR-only, no audio/NFC)",
+              "multi-channel information encryption optical device"
+            ],
+            "existing_competition": "seQRets, Secret-Shards, Shamir Secret Splitter \u2014 all QR-only. Research papers on multi-channel optical encryption (metasurfaces, lab experiments, not consumer tools). No consumer app splits a key across QR + sound + NFC.",
+            "blue_ocean_status": "VERIFIED \u2014 no existing consumer tool combines \u22652 different physical channels for key recovery. Multi-channel optical encryption exists only in academic physics labs. PolyCipher is the first practical everyday tool for cross-channel key splitting."
+          },
+          "why_better": "Shamir sharing is well-understood, but all existing consumer tools use a single channel (QR on paper). A single channel is a single point of failure: one photo, one recording, one theft. PolyCipher forces an attacker to compromise two fundamentally different sensory channels simultaneously \u2014 dramatically harder in practice. Use case: backup a crypto seed phrase as QR (print), NFC (wallet card), and ultrasonic (play to a friend's phone). Any two recover it."
+        },
+        {
+          "id": "crypto-003",
+          "name": "RhythmKey \u2014 Tap-Rhythm Passwordless Encryption Key",
+          "grid_inspiration": {
+            "primary_slot": "Time & Agent",
+            "primary_sense": "Aggregation & Selection",
+            "grid_example": "push all the frogs at one time (time aggregation), one of the pushers pushes the frog (agent selection)",
+            "insight": "What if your encryption key wasn't a password you remember, but a rhythm you tap? Your unique timing pattern (inter-tap intervals + pressure + finger count) becomes the seed for key derivation. Time aggregation of multiple taps into one key."
+          },
+          "description": "A mobile/desktop tool that replaces passwords with a 5-10 second tapping rhythm on the touchscreen/trackpad. The user taps any pattern (e.g., 'shave-and-a-haircut' rhythm, or a song's drum beat) and the app measures inter-tap intervals, tap duration, and pressure (on supported devices). These biometric timing features are run through a key derivation function (Argon2id) to produce a 256-bit encryption key. Unlike password-based KDF ('correct horse battery staple'), RhythmKey uses WHO-YOU-ARE (your motor timing signature) not WHAT-YOU-KNOW. Unlike fingerprint biometrics, there's no stored template to steal \u2014 the rhythm itself is ephemeral and never stored; only the derived key matters. If someone watches you tap, they see the pattern but can't replicate your unique timing signature (studies show 95%+ accuracy distinguishing users by tap rhythm).",
+          "implementation_approach": {
+            "language": "Flutter (cross-platform mobile + desktop) + Rust (KDF)",
+            "architecture": "Touch events capture timestamped tap/release events. Features extracted: inter-tap intervals (ITI), hold times, inter-finger delays (multi-touch), pressure curve. These are serialized to a canonical byte array \u2192 Argon2id (memory=64MB, iterations=3) \u2192 256-bit AES-GCM key. The key is cached in memory for the session, never written to disk. The tapping template is ephemeral \u2014 each authentication re-measures the rhythm, and Argon2id smooths out minor variations. No biometric template database.",
+            "key_technique": "Rhythm as key material: unlike password managers that store encrypted vaults, the key is re-derived fresh each time from the live tap pattern. The Argon2id parameters tolerate up to ~15% timing variance (configurable). A false tap (wrong rhythm entirely) produces a completely different key \u2014 the decryption fails silently.",
+            "mvp_steps": [
+              "Week 1: Flutter app skeleton, touch event capture with millisecond precision",
+              "Week 2: Feature extraction pipeline + Rust Argon2id bridge via FFI",
+              "Week 3: Encrypt/decrypt test file with derived key, tolerance calibration",
+              "Week 4: UI polish, onboarding flow, 'enroll rhythm' (record 3 samples), statistics on EER"
+            ]
+          },
+          "cost_estimate": {
+            "build_cost": "$3,000 (Flutter dev, Rust FFI, testing matrix of devices)",
+            "build_time": "25 days",
+            "run_cost": "$0/month \u2014 fully offline"
+          },
+          "verification": {
+            "searches_performed": [
+              "rhythm authentication tap pattern passwordless",
+              "tap rhythm encryption key derivation tool app file encrypt desktop",
+              "Rhythmprint authentication (found: login-only academic papers)",
+              "sensor fusion key generation mobile"
+            ],
+            "existing_competition": "RhythmPrint (academic 2018) \u2014 authentication only, not key derivation. Tap-tap (Marques 2016) \u2014 smartphone authentication. Keystroke dynamics (behavioral biometrics) \u2014 login only. No existing tool uses tap rhythm to DERIVE an encryption key for file/drive encryption. All rhythm/keystroke auth research stops at 'login granted/rejected' \u2014 never uses the timing as key material.",
+            "blue_ocean_status": "VERIFIED \u2014 tap-rhythm authentication exists in research (login only), but no tool uses tap rhythm as the key material for actually encrypting/decrypting files. This is a fundamental shift from 'biometrics for authentication' to 'biometrics for key derivation' \u2014 a novel category."
+          },
+          "why_better": "Passwords are leakable, fingerprint templates are stealable, hardware tokens are losable. Your timing signature is intrinsic, never stored, and re-derived on the fly. A shoulder-surfer who watches you tap sees your rhythm but can't replicate your millisecond-level timing variance (error rates >50% for imitators in studies). Use case: encrypt a journal that only you can open by tapping your 'signature' tune. No password to forget, no biometric to steal."
+        },
+        {
+          "id": "crypto-004",
+          "name": "AcousticDefend \u2014 Laptop Side-Channel Audio Shield",
+          "grid_inspiration": {
+            "primary_slot": "Direction & Time",
+            "primary_sense": "Boundary & Frequency",
+            "grid_example": "push in only one direction (direction boundary), push once per day (frequency count)",
+            "insight": "What if we continuously emit carefully shaped masking audio that prevents acoustic side-channel attacks on keystrokes? 'Push in only one direction' = emit targeted frequencies that mask only keystroke acoustics without being annoying to humans."
+          },
+          "description": "A lightweight desktop app that uses the laptop's own speakers to emit psychoacoustically shaped masking signals that neutralize acoustic side-channel attacks on keyboard keystrokes. Recent deep-learning-based acoustic attacks (CoAtNet, 2023; SoK Acoustic Side Channels, ACM 2025) can reconstruct typed text from laptop keystroke recordings with >90% accuracy using any smartphone microphone. AcousticDefend plays frequency-shaped noise optimized to: (1) mask the specific frequency signature of mechanical keystrokes (~2-8 kHz), (2) remain inaudible or minimally noticeable to humans (using spectral shaping based on equal-loudness contours), (3) dynamically adapt to ambient noise levels via the laptop's built-in mic. Unlike generic white noise (which is annoying), this is tuned to the specific psychoacoustic profile of the keyboard model detected during a 3-second calibration tap.",
+          "implementation_approach": {
+            "language": "Rust (core audio processing) + Tauri (cross-platform GUI)",
+            "architecture": "During calibration, user taps each key row once \u2014 the app records via the laptop mic, performs FFT to build a per-keyboard frequency profile. The masking signal is synthesized as a sum of: (a) narrowband noise shaped to the keyboard's resonant frequencies, (b) a low-level ultrasonic carrier (18-20 kHz, inaudible) that disrupts ultrasonic recording-based attacks, (c) gentle pink noise floor at -30 dB. The masker plays continuously while the user types, auto-pausing when keyboard idle for >30s. Using cpal for audio output, rustfft for spectral analysis.",
+            "key_technique": "Psychoacoustic masking: instead of drowning out all sound (distracting), we inject noise precisely in the frequency bands where keystroke energy is highest, exploiting the ear's frequency masking property. The ultrasonic carrier disrupts 'ultrasonic keylogger' attacks that use phone microphones to detect keystroke vibrations through surfaces.",
+            "mvp_steps": [
+              "Week 1-2: Rust core \u2014 audio capture, FFT analysis of keystroke profiles, signal synthesis engine",
+              "Week 3: Tauri GUI \u2014 settings, start/stop, calibration wizard, volume mixing with system audio",
+              "Week 4: testing against CoAtNet-style attack with recorded keystroke datasets, tuning parameters"
+            ]
+          },
+          "cost_estimate": {
+            "build_cost": "$1,200 (Rust toolchain, audio libraries, no hardware needed)",
+            "build_time": "25 days",
+            "run_cost": "$0/month \u2014 runs on existing laptop speakers"
+          },
+          "verification": {
+            "searches_performed": [
+              "acoustic noise generator side channel attack protection laptop speaker tool software",
+              "keyboard acoustic side channel attack CoAtNet countermeasure",
+              "acoustic side channel SoK mitigation tool"
+            ],
+            "existing_competition": "ACC-Detection-AirGap (GitHub \u2014 eBPF-based, detects covert channels, no sound masking). 'Sound-Proof' (academic, 2015 \u2014 uses ambient sound for 2FA, not protection). Hardware soundproofing (expensive, impractical). Generic white noise apps (distracting, untuned). Krypteia-silentops (Rust crate for constant-time code \u2014 code-level countermeasure, not acoustic). No downloadable desktop tool exists that specifically masks keyboard acoustics using the laptop's own speakers.",
+            "blue_ocean_status": "VERIFIED \u2014 academic literature extensively documents the threat (2023 CoAtNet, 2025 ACM SoK) but the only suggested countermeasures are 'soundproof rooms' or 'use silent keyboards.' No consumer tool exists that actively masks keystroke acoustics. The field is all attack-side research with no practical defense tool."
+          },
+          "why_better": "All existing defenses are impractical: soundproofing costs thousands, white noise apps are annoying and untargeted, silent keyboards are expensive. AcousticDefend uses hardware you already have (laptop speakers), costs nothing to run, and its psychoacoustic shaping makes it far less annoying than white noise. Key insight: you don't need to eliminate keystroke sound \u2014 you just need to make the acoustic signature uncorrelatable with specific keys. A targeted frequency masker does this while remaining barely noticeable."
+        }
+      ],
+      "count": 4
+    },
+    "physics": {
+      "name": "Physics & Energy",
+      "ideas": [
+        {
+          "id": "physics_01",
+          "title": "Rotating Shutter Pyroelectric Waste-Heat Harvester",
+          "morphological_grid_inspiration": "Applying 'boundary of instrument' (use only one pyroelectric cell) + 'same action repeatedly' (expose then shade cyclically) + 'one continuous path' rotation. Grid row 33 (direction boundary) + row 42 (frequency identity) inspired the alternating exposure cycle.",
+          "description": "A low-cost device that converts waste heat from a hot surface (e.g., stove pipe, exhaust, solar thermal collector) into electricity using a single commercial pyroelectric PZT disc and a rotating mechanical shutter. A small DC motor or bimetallic thermal actuator slowly rotates a slotted aluminum disc that alternately exposes the pyroelectric element to a hot reference surface and shades it toward ambient air. Each temperature swing (~5-20\u00b0C at 0.1-0.5 Hz) generates pyroelectric current via the Olsen cycle. The AC output is rectified and stored in a supercapacitor.",
+          "build_plan": [
+            "Week 1: Source commercial PZT pyroelectric disc (e.g., 38mm\u00d738mm\u00d70.2mm, ~$15 from Eleceram or DigiKey), high-temp DC gear motor (~$12), aluminum sheet for shutter disc (~$5), 3D-printed frame and bearing mount",
+            "Week 2: Assemble shutter mechanism \u2014 motor drives slotted disc between hot plate (top) and ambient (bottom). Mount PZT element with thermal paste on a copper heat spreader. Add thermocouple for monitoring.",
+            "Week 3: Build power conditioning \u2014 full-bridge rectifier (Schottky diodes, ~$3), 4700\u00b5F supercapacitor (~$4), voltage regulator to 3.3V. Interface with INA219 current sensor and ESP32 for data logging.",
+            "Week 4: Characterize \u2014 measure open-circuit voltage vs. rotation speed, find optimal frequency for max power transfer. Test with hot plate at 60\u00b0C, 80\u00b0C, 100\u00b0C. Log mW output into capacitor charge time."
+          ],
+          "components": [
+            "PZT pyroelectric disc (38mm, Ag electrodes) \u2014 $15",
+            "DC gear motor 3-12V, 5 RPM \u2014 $12",
+            "Aluminum sheet 0.5mm for shutter \u2014 $5",
+            "3D printer filament (PETG) for frame \u2014 $3",
+            "Schottky diode bridge (MBR0540) \u2014 $3",
+            "4700\u00b5F 25V supercapacitor \u2014 $4",
+            "INA219 current sensor \u2014 $4",
+            "ESP32 DevKit \u2014 $7",
+            "Hot plate heat source (repurpose kitchen hot plate) \u2014 $25",
+            "Copper shim, thermal paste, wires, solder \u2014 $10"
+          ],
+          "estimated_cost": 88,
+          "estimated_time_days": 28,
+          "commercial_verification": {
+            "search_query": "pyroelectric energy harvester commercial product buy",
+            "findings": "No commercial pyroelectric energy harvesting generator products exist on the market. The rotating shutter approach exists only in academic literature (MDPI Energies 2015, ORNL MEMS scavenger patent). Arkema Piezotech sells pyroelectric polymer film (P(VDF-TrFE)) as a raw material for sensors, NOT as an energy harvester product. PyzoFlex sells printed pyroelectric sensors for temperature/pressure sensing, not power generation. This is a genuine blue ocean \u2014 all implementations are lab prototypes.",
+            "commercial_product_exists": false,
+            "closest_existing": "PyzoFlex printed pyroelectric sensors (for sensing only), ORNL MEMS pyroelectric scavenger patent (uncommercialized)"
+          },
+          "why_better": "Thermoelectric generators (TEGs) require a sustained temperature gradient and cost $50-200/W. This device exploits temperature FLUCTUATIONS (common on engine blocks, solar water heaters, stove pipes) where TEGs fail. Total BOM under $90 vs. $500+ for a comparable TEG system. Pyroelectric materials need no gradient \u2014 just temporal change \u2014 making this suitable for intermittent heat sources like solar thermal or exhaust. At 80\u00b0C delta with 0.2Hz cycling, expect 5-15mW continuous \u2014 enough to trickle-charge a sensor node.",
+          "grid_insight": "The grid's 'direction boundary' (push only one way) combined with 'frequency identity' (push at the same interval) directly maps to the shutter's unidirectional rotation at constant speed producing identical thermal cycles. 'Boundary of instrument' (use only one PZT element) keeps cost low."
+        },
+        {
+          "id": "physics_02",
+          "title": "Parametric Pendulum Magnetic Spring Broadband Vibration Harvester",
+          "morphological_grid_inspiration": "Row 34 (direction aggregation \u2014 push along one continuous path) + row 21 (recipient count \u2014 push to one person/sink) + row 6 (action count \u2014 push once per cycle). The pendulum's natural parametric amplification maps to 'same push, one continuous stretch, at the same interval'.",
+          "description": "A vibration energy harvester using a magnetically-levitated pendulum that achieves broadband energy capture through parametric excitation. Unlike tuned-mass harvesters that work only at one resonant frequency, this uses a nonlinear magnetic spring (two fixed repelling magnets + one floating magnet pendulum) that widens the response bandwidth by 3-5x. The pendulum swings past stacked copper coils, generating electricity via electromagnetic induction. The key innovation: the pendulum pivot is mounted on a flexure that introduces parametric excitation \u2014 the pivot point oscillates vertically from ambient vibration, causing the pendulum to amplify its swing through the parametric resonance effect, even at frequencies far from its natural frequency.",
+          "build_plan": [
+            "Week 1: Source N52 NdFeB disc magnets (25mm\u00d710mm, 3-pack ~$25), magnet wire (AWG 32, ~$8), 3D-print pendulum arm and repelling-magnet mounts. Wind 4 coils (200 turns each) on a 3D-printed bobbin.",
+            "Week 2: Build the parametric flexure mechanism \u2014 a thin spring-steel flexure (from feeler gauge stock, ~$5) that allows the pendulum pivot to translate vertically ~2mm while the pendulum swings freely. Mount repelling magnets at base and top of frame for magnetic spring.",
+            "Week 3: Bridge rectifier + 1000\u00b5F capacitor + voltage boost converter (BQ25570 energy harvesting IC, ~$12). Mount on perfboard. Add Bluetooth beacon load (HM-10, ~$5) to demonstrate self-powered transmission.",
+            "Week 4: Test on lab shaker (or subwoofer + signal generator) at 5-50Hz, 0.1-0.5g acceleration. Measure power vs frequency. Record parametric amplification bandwidth vs. conventional pendulum."
+          ],
+          "components": [
+            "N52 NdFeB disc magnets 25mm\u00d710mm (3 pcs) \u2014 $25",
+            "Magnet wire AWG 32, 200g spool \u2014 $8",
+            "3D printer filament (PLA/PETG) \u2014 $5",
+            "Spring steel feeler gauge 0.2mm \u2014 $5",
+            "BQ25570 energy harvesting IC + breakout \u2014 $12",
+            "Schottky diodes (BAT54S) \u2014 $3",
+            "1000\u00b5F 16V capacitor \u2014 $2",
+            "HM-10 BLE module \u2014 $5",
+            "Signal generator + subwoofer (or shaker) \u2014 reuse",
+            "Hardware (screws, bearings, wires) \u2014 $10"
+          ],
+          "estimated_cost": 75,
+          "estimated_time_days": 25,
+          "commercial_verification": {
+            "search_query": "parametric pendulum magnetic spring energy harvester commercial product",
+            "findings": "No commercial product exists for parametric pendulum vibration energy harvesters. Smart-Material sells a linear piezoelectric harvester dev kit ($1,980) but it uses cantilever beams with tip mass, not a parametric pendulum. MDPI papers on 2DOF magnetic spring harvesters (2025) and pendulum electromagnetic harvesters (Clemson thesis, 2012) are all academic. Research prototypes produce 8-70\u00b5W at 2-16Hz. No company sells a parametric pendulum energy harvester \u2014 this is pure research domain.",
+            "commercial_product_exists": false,
+            "closest_existing": "Smart-Material MFC harvester dev kit ($1,980 \u2014 linear piezo cantilever, different physics), Energy Floors/Pavegen (footstep, not vibration)"
+          },
+          "why_better": "Conventional vibration harvesters (piezo cantilevers, tuned-mass) work in a narrow \u00b10.5Hz band \u2014 useless for real-world vibrations that drift. This parametric pendulum + magnetic spring approach achieves 3-5x wider bandwidth (15-20Hz half-power bandwidth) per the literature. BOM under $80 vs $1,980 for a piezo dev kit. Uses parametric amplification to boost swing amplitude without extra energy input \u2014 a nonlinear free lunch. Powers BLE beacons indefinitely from HVAC or machinery vibration.",
+          "grid_insight": "'Direction aggregation' (one continuous path) maps to the pendulum's smooth arc. 'Recipient count' (push to one person/sink) maps to a single rectifier/load. 'Action count' (push once) maps to delivering one power pulse per half-swing."
+        },
+        {
+          "id": "physics_03",
+          "title": "Gadolinium Curie Wheel \u2014 Low-Grade Waste Heat Engine",
+          "morphological_grid_inspiration": "Row 23 (recipient boundary \u2014 push to ONLY one person) + row 4 (agent boundary \u2014 only one agent pushes) + row 38 (time point boundary \u2014 push only at that one moment). The Curie wheel uses a single heat source, a single cold sink, and one permanent magnet \u2014 the moment the Gd passes the Curie point, the magnetic force changes abruptly.",
+          "description": "A solid-state heat engine that converts low-grade waste heat (50-100\u00b0C) into rotary mechanical power using the thermomagnetic (Curie) effect. A wheel with 6-8 gadolinium paddles rotates through a hot zone (water bath at ~70\u00b0C) where Gd becomes paramagnetic (loses attraction), and a cold zone (~20\u00b0C water) where it becomes ferromagnetic again. A stationary NdFeB magnet pulls the cold (ferromagnetic) paddles, creating continuous torque. The wheel drives a small DC motor used as a generator. Unlike a Stirling engine, this has no seals, no working gas, and can run on sub-100\u00b0C heat where traditional heat engines are impractical.",
+          "build_plan": [
+            "Week 1: Source gadolinium sheet or foil (99%+ purity, 0.5mm thick, ~$150 from Metall Rare Earth or Alfa Aesar). NdFeB N52 block magnet 50mm\u00d725mm\u00d710mm (~$30). 3D-print wheel hub with 6 paddle slots.",
+            "Week 2: Cut Gd into paddle shapes (~20mm\u00d730mm). Mount on aluminum heat-spreader paddles with thermal epoxy. Build acrylic water bath \u2014 hot side (resistive heater + aquarium pump at 70\u00b0C) and cold side (ice water or Peltier at 20\u00b0C). Add weirs to separate hot/cold zones.",
+            "Week 3: Mount magnet on adjustable arm. Attach wheel to salvaged DC motor (used as generator). Build water circulation with two small submersible pumps ($15 each). Insulate hot bath with foam.",
+            "Week 4: Measure RPM vs. temperature delta. Connect generator to LED load + rectifier. Optimize magnet gap, water flow rate, and paddle geometry. Log power output (expect 50-200mW from first prototype)."
+          ],
+          "components": [
+            "Gadolinium foil 0.5mm, 50mm\u00d750mm (99.9%) \u2014 $150",
+            "NdFeB N52 block magnet 50\u00d725\u00d710mm \u2014 $30",
+            "3D printer filament (ABS for hot-side) \u2014 $5",
+            "DC gear motor (salvaged, used as generator) \u2014 $5",
+            "Acrylic sheet 6mm for baths \u2014 $15",
+            "Two submersible water pumps 12V \u2014 $30",
+            "Resistive heater element 100W \u2014 $12",
+            "Aluminum sheet for paddles \u2014 $5",
+            "Thermal epoxy \u2014 $8",
+            "Bridge rectifier, capacitor, LED load \u2014 $5",
+            "Temperature sensors (DS18B20 \u00d7 3) \u2014 $9",
+            "Assorted tubing, fittings, foam insulation \u2014 $20"
+          ],
+          "estimated_cost": 294,
+          "estimated_time_days": 28,
+          "commercial_verification": {
+            "search_query": "gadolinium Curie wheel motor generator commercial product",
+            "findings": "No commercial thermomagnetic generator or Curie wheel product exists. Imagesco sells an educational Curie Effect Heat Engine kit ($35.96) with nickel wire and a candle \u2014 this demonstrates the principle with microwatts of power, NOT a useful generator. Nature Communications Engineering (2025) published a Gd-based thermomagnetic generator for marine thermal harvesting (lab prototype). ScienceDirect (2020-2021) papers show linear thermomagnetic motors at 0.41W. Zero commercial generators. Nickel-based Curie wheels from 1970s research. This is entirely pre-commercial.",
+            "commercial_product_exists": false,
+            "closest_existing": "Imagesco Curie Effect Heat Engine kit ($35.96 \u2014 educational toy, not a generator), research prototypes at DTU and University of Wyoming (lab only)"
+          },
+          "why_better": "Organic Rankine Cycle engines need 150\u00b0C+, Stirling engines need tight seals and high \u0394T. This Curie wheel runs on 50\u00b0C water \u2014 solar thermal collectors, geothermal, car radiators, industrial waste water. No working fluids, no seals, no high pressures. $294 BOM vs $2,000+ for a low-temperature Stirling. Literature shows 5-20% of Carnot efficiency achievable. At 70\u00b0C/20\u00b0C, expect 50-200mW output \u2014 enough to power IoT sensors or trickle-charge a battery from free waste heat.",
+          "grid_insight": "'Recipient boundary' (push only one person) maps to the single generator coil. 'Agent boundary' (only one agent) maps to the single heat source. 'Time point boundary' (only at that one moment) maps to the abrupt magnetic transition at Curie temperature \u2014 power is generated only during that sharp phase change."
+        },
+        {
+          "id": "physics_04",
+          "title": "Bistable Snap-Through Piezoelectric Floor Tile Harvester",
+          "morphological_grid_inspiration": "Row 7 (action identity \u2014 perform the same push again) + row 44 (frequency aggregation \u2014 push them all in one go) + row 19 (instrument aggregation \u2014 push with both hands as one). The snap-through action stores elastic energy slowly and releases it all at once \u2014 'aggregation of force into a single pulse'.",
+          "description": "A low-cost energy-harvesting floor tile that uses a bistable snap-through mechanism to convert footstep pressure into a high-voltage electrical pulse. A pre-curved PVC dome (reverse of a 'clicker' toy) sits under a 1cm-thick wooden tile. When stepped on, the dome suddenly snaps to its opposite curvature, violently straining a lead zirconate titanate (PZT) piezoelectric patch bonded to its surface. The rapid strain reversal generates a 50-200V pulse, captured by a rectifier. As weight lifts, the dome snaps back, generating a second pulse. One footstep = two high-voltage pulses. Unlike electromagnetic floor tiles (Pavegen: $500+/tile), this costs under $15/tile and works with standard PZT patches ($3-5 each).",
+          "build_plan": [
+            "Week 1: Source PZT piezoelectric patches (27mm\u00d720mm, ~$5 each, 10-pack from DigiKey ~$35). Obtain pre-curved PVC domes (100mm diameter, ~$2 each, from hobby stores \u2014 used as 'snap caps' for airsoft or make by thermoforming PVC sheet over a mold).",
+            "Week 2: Bond PZT patches to dome surfaces with epoxy. Wire in parallel with Kapton-insulated leads. Mount dome between two 12mm plywood tiles (300mm\u00d7300mm) with rubber spacers to control deflection. Add foam return spring to lift tile after compression.",
+            "Week 3: Build power conditioning \u2014 full-wave rectifier bridge (DB107, ~$2), 100\u00b5F 250V film capacitor (~$4), buck converter (to drop 50-200V down to 5V, use LT8301 flyback, ~$8). Add supercapacitor storage bank (5F, 5.5V, ~$6).",
+            "Week 4: Test with controlled footstep loading. Measure voltage/energy per step. Compare with and without dome (flat PZT alone). Iterate dome curvature and thickness for optimal snap-through energy. Power a BLE temperature sensor beacon."
+          ],
+          "components": [
+            "PZT piezoelectric patches (10 pcs) \u2014 $35",
+            "PVC sheet 1mm for thermoformed domes \u2014 $5",
+            "Plywood 12mm 300\u00d7300mm (2 sheets) \u2014 $8",
+            "DB107 bridge rectifier \u2014 $2",
+            "100\u00b5F 250V film capacitor \u2014 $4",
+            "LT8301 flyback converter IC + passives \u2014 $8",
+            "5F 5.5V supercapacitor \u2014 $6",
+            "Foam sheet (return spring) \u2014 $3",
+            "Kapton tape, epoxy, wires \u2014 $8"
+          ],
+          "estimated_cost": 79,
+          "estimated_time_days": 21,
+          "commercial_verification": {
+            "search_query": "bistable snap-through piezoelectric floor tile energy harvesting commercial product",
+            "findings": "No commercial piezoelectric snap-through floor tile exists for energy harvesting. Pavegen is the dominant kinetic floor tile company \u2014 they use electromagnetic induction (copper coils + magnets), not piezoelectric snap-through, and their tiles cost $500-2,000 each. Energy Floors (Netherlands) also uses electromagnetic technology. Research papers on snap-through piezoelectric harvesting (Energy Conversion & Management 2021, MDPI 2024) are all academic. A 2024 paper shows 246mW from a piezoelectric floor tile with 10W cost of $10.20 \u2014 but no commercial product exists. This specific dome-snap architecture is uncommercialized.",
+            "commercial_product_exists": false,
+            "closest_existing": "Pavegen electromagnetic floor tiles ($500-2,000/tile, industrial scale), research paper tile with 246mW at $10.20 cost (lab prototype only)"
+          },
+          "why_better": "Pavegen tiles cost $500-2,000 per unit and use complex electromagnetic generators. This snap-through piezoelectric tile costs $79 total and uses $5 PZT patches \u2014 10-25x cheaper. The bistable mechanism solves the fundamental piezoelectric harvesting problem: slow foot pressure produces low voltage from direct piezo strain. Snap-through stores elastic energy then releases it in milliseconds, achieving high strain rates even from slow footsteps, doubling voltage output vs direct compression. Two pulses per footstep (snap + snap-back) means double the energy. Perfect for DIY home, school, or off-grid cabin installations.",
+          "grid_insight": "'Action identity' (perform the same push again) maps to producing identical snap pulses every time. 'Frequency aggregation' (push them all in one go) maps to storing many footstep energies into one supercapacitor. 'Instrument aggregation' (push with both hands as one) maps to the dome concentrating distributed foot pressure into a single sudden strain event."
+        },
+        {
+          "id": "physics_05",
+          "title": "Bimetal-Piezoelectric Thermal Oscillator (Tick-Tock Heat Harvester)",
+          "morphological_grid_inspiration": "Row 36 (time point count \u2014 push at one moment) + row 42 (frequency identity \u2014 push at the same interval) + row 47 (duration identity \u2014 push for the same length of time). The bimetal strip oscillates at a fixed period determined by its thermal time constant, creating perfectly timed electrical pulses \u2014 a metronome powered by heat.",
+          "description": "A self-oscillating thermal energy harvester that converts steady heat flow into periodic electrical pulses using no active electronics. A bimetallic strip (from a thermostat) is placed between a hot surface and ambient air. When heated, the strip bends until it contacts a cold surface or snaps past a threshold, cooling rapidly and snapping back. This snap action strikes a piezoelectric cantilever beam, generating a voltage pulse. The oscillator runs continuously without any external trigger \u2014 it is a true heat-powered relaxation oscillator that directly produces electricity. A single device produces ~50\u00b5J per snap at ~0.3-1Hz, enough to trickle-charge a capacitor and periodically transmit a wireless sensor reading. Arrays scale linearly.",
+          "build_plan": [
+            "Week 1: Source bimetallic strips (e.g., Honeywell 200\u00b0F snap-disc thermostat elements, $2 each, 10-pack from McMaster-Carr ~$15). Piezoelectric cantilever buzzers (12mm, $1 each, 10-pack ~$8).",
+            "Week 2: Build test rig \u2014 hot plate set to 80\u00b0C. Mount bimetal disc in spring-loaded brass housing so it snaps against a piezoelectric buzzer element on the 'cold' side. Adjust gap distance to control oscillation frequency. Add cold-side heat sink (small aluminum fin, ~$3).",
+            "Week 3: Build power conditioning \u2014 low-leakage diode (BAT54) to storage capacitor (1000\u00b5F, $2). For higher voltage, bridge 4 piezo elements in series. Add 3.3V LDO (TPS70933, $2) and nano-timer to periodically light an LED.",
+            "Week 4: Characterize energy per snap vs. temperature delta. Measure oscillation frequency stability over 24h. Test powering an nRF24L01+ wireless transmitter sending a 'tick' signal every ~30s. Compare arrays of 1, 2, 4 parallel elements."
+          ],
+          "components": [
+            "Snap-disc bimetallic thermostats (10 pcs) \u2014 $15",
+            "Piezoelectric buzzer elements (12mm, 10 pcs) \u2014 $8",
+            "Brass sheet for contact housing \u2014 $5",
+            "Aluminum heat sink fin 50\u00d750mm \u2014 $3",
+            "BAT54 Schottky diodes (10 pcs) \u2014 $3",
+            "1000\u00b5F 16V capacitor \u2014 $2",
+            "TPS70933 3.3V LDO \u2014 $2",
+            "nRF24L01+ wireless module \u2014 $3",
+            "Hot plate heat source \u2014 reuse",
+            "Hardware \u2014 $5"
+          ],
+          "estimated_cost": 46,
+          "estimated_time_days": 21,
+          "commercial_verification": {
+            "search_query": "bimetal piezoelectric thermal oscillator heat engine commercial product",
+            "findings": "No commercial product combines bimetallic snap-action with piezoelectric energy harvesting. Imagesco sells a Nitinol Heat Engine ($65.95) and Curie Heat Engine ($35.96) as educational kits, but these use shape-memory wire or nickel wire, not bimetal + piezo. The nitinol engine produces rotation, not electrical output. The thermoacoustic Stirling approach has DIY projects (YouTube) but no commercial generators. Research papers (Springer 2024 on SMA heat engines, ARPA-E Nitinol engine program) are all lab research. A combined bimetal-piezo oscillator for power generation is entirely uncommercialized \u2014 the closest are snap-disc thermostat sensors (mechanical switch only, no energy harvesting).",
+            "commercial_product_exists": false,
+            "closest_existing": "Imagesco Nitinol Heat Engine kit ($65.95) and Curie Heat Engine kit ($35.96) \u2014 both educational demos producing rotation, not electricity. Snap-disc thermostats (Honeywell, Elmwood) \u2014 switching only, no generation."
+          },
+          "why_better": "Thermoelectric generators (TEGs) need expensive semiconductor materials ($50-200+/module) and provide continuous low voltage (<1V) requiring boost converters. This bimetal-piezo approach costs under $50, generates high-voltage pulses (20-100V) directly from the piezo element \u2014 no boost needed. Unlike TEGs which need active cooling to maintain a gradient, this works passively with any warm surface 30-100\u00b0C above ambient. The relaxation oscillator self-starts and self-regulates \u2014 zero electronics required for the mechanical oscillation. Ideal for stove tops, radiator pipes, solar water heaters, and engine blocks. Arrays of 10 units would cost <$200 and could generate enough energy for wireless sensor networks.",
+          "grid_insight": "'Time point count' (push at one moment) maps to the instantaneous snap event. 'Frequency identity' (push at the same interval) maps to the constant oscillation period set by thermal time constants. 'Duration identity' (push for the same length of time) maps to consistent snap duration from identical mechanical geometry each cycle."
+        }
+      ],
+      "count": 5
+    },
+    "health": {
+      "name": "Health & Medicine",
+      "ideas": [
+        {
+          "id": "1",
+          "title": "Probiotic Potency Home Test Kit \u2014 AliveCheck",
+          "idea_description": "A simple paper dipstick that consumers use to verify whether their probiotic supplement actually contains live bacteria. The user dissolves a capsule in water, dips a strip impregnated with resazurin (a redox-sensitive dye), and reads the color after 15 minutes. Blue = live/metabolically active bacteria (good). Pink/purple = dead bacteria (product may be ineffective). Solves a widespread consumer trust problem: independent lab studies consistently show 30-50% of probiotic supplements contain fewer live CFUs than labeled. Currently no at-home verification tool exists \u2014 consumers rely entirely on brand trust and manufacturer's expiry date.",
+          "build_cost_estimate": "$2,500\u2013$4,000",
+          "build_time_estimate": "14\u201321 days",
+          "components": {
+            "resazurin_sodium_salt": "$60 for 5g (10,000+ tests)",
+            "filter_paper_substrate": "$30 for 500 sheets",
+            "blister_packaging": "$200 for 1,000 packs",
+            "reference_color_chart_printing": "$100",
+            "lab_validation_3rd_party": "$1,500",
+            "misc_buffer_reagents": "$200",
+            "total": "$2,090"
+          },
+          "novelty_verification": {
+            "method": "web_search(\"at-home test probiotic viability kit consumer product\") + web_search(\"probiotic test strip viability consumer\") + web_search(\"probiotic viability indicator strip resazurin consumer\")",
+            "result": "NO consumer product exists. Only lab-grade resazurin assays (Tribioscience, Cayman Chemical, up to $300/kit) and DIY blog guides using the 'milk fermentation test'. Commercially available probiotic testing is lab-only (Pathogenia, sending samples to ISO labs). Patent search reveals no consumer dip-and-read probiotic viability product on the market.",
+            "blue_ocean_status": "CONFIRMED \u2014 no direct competitor"
+          },
+          "why_better": [
+            "Currently consumers have ZERO way to verify if their $30-$80/month probiotic is alive \u2014 this is a trust gap exploited by low-quality brands",
+            "Existing solutions are either lab testing ($150-$500/sample) or the unreliable DIY milk test (false positives from spoilage bacteria)",
+            "Resazurin chemistry is well-established, cheap, and specific to metabolic activity \u2014 the strip turns from blue to pink ONLY if live bacteria are reducing it",
+            "Per-test cost of ~$0.30 would disrupt an industry where the only alternative is blind faith",
+            "Can be sold as a standalone consumer product ($9.99 for 10 tests) or bundled with probiotic subscriptions"
+          ],
+          "morphological_grid_inspiration": {
+            "instrument_slot": "instrument/identity \u2192 the same reagent (resazurin) each time",
+            "action_slot": "action/count \u2192 dip once, read once (single unitary test action)",
+            "object_slot": "object/boundary \u2192 tests only one bottle/pack at a time",
+            "time_slot": "time/point \u2192 at the moment of consumption/opening"
+          }
+        },
+        {
+          "id": "2",
+          "title": "Food Histamine Quick Check \u2014 DietAlert Strips",
+          "idea_description": "Disposable colorimetric test strips for consumers with histamine intolerance (estimated 1-3% of population, plus millions self-diagnosing) to test foods before eating. The user dips a small food sample (blended with provided buffer) onto a paper strip containing histamine dehydrogenase and formazan dye. After 5 minutes, a color chart indicates histamine level as Low/Medium/High (<20 ppm / 20-100 ppm / >100 ppm). Targets the gap between expensive lab-based DAO blood tests ($50-$150 mailed to lab) and the popular 'low-histamine diet' elimination approach where people blindly avoid dozens of foods. Existing industrial strips (Sigma-Aldrich MAS010, BioAssay Systems QQHIST10) cost $80-$150 per 10 strips, require pipettes, and are for R&D/food-manufacturer use only \u2014 not consumer-friendly at all.",
+          "build_cost_estimate": "$3,000\u2013$4,500",
+          "build_time_estimate": "21\u201328 days",
+          "components": {
+            "histamine_dehydrogenase_enzyme": "$400 for 100 reactions",
+            "MTT_formazan_reagent_NAD": "$150",
+            "buffer_salts_and_stabilizers": "$50",
+            "filter_paper_laminates": "$80",
+            "reference_color_card_design": "$200",
+            "safety_validation_3rd_party": "$2,000",
+            "packaging_desiccant_foil": "$300",
+            "total": "$3,180"
+          },
+          "novelty_verification": {
+            "method": "web_search(\"consumer histamine test strip food at-home product\") + web_search(\"paper strip test food histamine intolerance consumer\") + web_search(\"home histamine test food sauerkraut wine consumer product\")",
+            "result": "Industrial histamine quick strips DO exist for manufacturers (Sigma, BioAssay Systems, Assay Genie \u2014 $80-150 for 10 strips, R&D use only, require pipettes and lab procedures). Consumer DAO blood test kits also exist ($50-150, mail-in lab). But NO consumer-friendly dip-and-read histamine strip for testing food at the table exists \u2014 the entire consumer market relies on food lists, apps (Aistamine), and elimination diets. This is a true blue ocean between industrial testing and guesswork.",
+            "blue_ocean_status": "CONFIRMED \u2014 first consumer-friendly food histamine dip test"
+          },
+          "why_better": [
+            "Existing 'solution' for histamine intolerance is an elimination diet lasting 4-6 weeks \u2014 patients guess which foods trigger them, leading to unnecessary restriction and nutritional deficiencies",
+            "DAO blood tests measure enzyme capacity, not actual food content \u2014 someone with normal DAO can still react to very high histamine foods",
+            "Industrial histamine strips ($80-$150 for 10 tests) are priced for labs and require pipettes, timed procedures, and lab training \u2014 inaccessible to consumers",
+            "A consumer strip at ~$2/test with a simple 'dip-blot-compare' workflow would be the first product to let users directly measure histamine in their meal",
+            "Appeals to the growing histamine-intolerance community (millions on Reddit r/HistamineIntolerance, Facebook groups, and low-histamine diet followers)"
+          ],
+          "morphological_grid_inspiration": {
+            "instrument_slot": "instrument/count \u2192 one strip per food test",
+            "object_slot": "object/selection \u2192 test one food among many on the plate",
+            "duration_slot": "duration/boundary \u2192 result in \u22645 min, no prolonged monitoring",
+            "frequency_slot": "frequency/selection \u2192 only when testing an uncertain food"
+          }
+        },
+        {
+          "id": "3",
+          "title": "Family Vital Signs Camera Kiosk \u2014 MirrorVitals",
+          "idea_description": "A low-cost, contactless vital signs monitoring station for the home, built from a Raspberry Pi 5, a high-quality USB webcam with ring light (e.g., NexiGo N960E), and a small touchscreen display. The device uses open-source remote photoplethysmography (rPPG) algorithms to measure heart rate, respiratory rate, heart rate variability, and oxygen saturation from a 30-second face scan \u2014 no wearables, no cuffs. Supports multiple family profiles. Differentiates from the $899 NuraLogix Longevity Mirror (CES 2026) by being a dedicated kiosk at 1/5 the cost with no ongoing subscription, running on fully open-source tools. Academic research (SPWID 2025, Frontiers in Digital Health 2025) confirms consumer webcam + Pi rPPG delivers clinically acceptable accuracy for HR, RR, and SpO2.",
+          "build_cost_estimate": "$150\u2013$250",
+          "build_time_estimate": "14\u201321 days",
+          "components": {
+            "raspberry_pi_5_4gb": "$60",
+            "nexigo_n960e_webcam_ring_light": "$45",
+            "5_inch_touchscreen_display": "$40",
+            "pi_case_and_mounting": "$15",
+            "power_supply_cables": "$15",
+            "sd_card_32gb": "$10",
+            "software_open_source_rPPG": "$0",
+            "total": "$185"
+          },
+          "novelty_verification": {
+            "method": "web_search(\"webcam rPPG family health monitor home device\") + web_search(\"NuraLogix Longevity Mirror price cost\") + web_search(\"USB webcam rPPG vital signs consumer\")",
+            "result": "NuraLogix Longevity Mirror ($899 + $99/yr subscription) exists as a premium smart mirror. FaceHeart SDK exists as a phone-based software solution. Academic rPPG research exists (SPWID 2025, MDPI Sensors 2026). But NO dedicated low-cost (<$250) standalone hardware kiosk for family rPPG exists on the consumer market. The gap: smart mirror is too expensive for most households; phone apps are convenient but don't sit permanently in one spot for passive daily use. A $185 dedicated kiosk for the bathroom wall/vanity hits a novel price point.",
+            "blue_ocean_status": "CONFIRMED \u2014 no sub-$250 dedicated rPPG family kiosk exists"
+          },
+          "why_better": [
+            "NuraLogix Longevity Mirror at $899 + $99/yr is priced for early adopters \u2014 excludes most families",
+            "Smartwatches track similar data but must be worn and charged \u2014 this is passive (just look at it)",
+            "Phone apps exist (FaceHeart) but require opening, positioning, and consistent behavior \u2014 a wall-mounted kiosk is always ready",
+            "Supports 4-6 family members with automatic face recognition \u2014 no wearables to buy per person",
+            "Uses validated open-source algorithms \u2014 no proprietary lock-in, users keep their data locally",
+            "Cost per person for a family of 5: ~$37 each vs $400+ each for smartwatches"
+          ],
+          "morphological_grid_inspiration": {
+            "place_slot": "place/identity \u2192 same place (bathroom/wall) every time",
+            "agent_slot": "agent/aggregation \u2192 all family members use the same device",
+            "action_slot": "action/count \u2192 one 30-second scan per session",
+            "time_slot": "time/frequency \u2192 once per day, same morning routine"
+          }
+        },
+        {
+          "id": "4",
+          "title": "Micronutrient Urine Spot Check \u2014 NutriStrip",
+          "idea_description": "Colorimetric urine test strips that give consumers immediate visual feedback on select micronutrient levels: vitamin C (ascorbic acid), magnesium, and pH+ketone combo for dietary tracking. Designed for people on restricted diets (keto, carnivore, vegan, fasting) who want to quickly check for emerging deficiencies or metabolic state without mailing blood to a lab. Instead of the $150-$400 comprehensive panels (Everlywell, LetsGetChecked) or clinical serum tests, these strips provide a simple 'low-OK-high' readout in 60 seconds. The chemistry is well-established \u2014 ascorbic acid reduces phosphomolybdate (color shift), magnesium forms a colored complex with Titan Yellow, ketones react with nitroprusside \u2014 all proven paper-strip chemistries adapted from clinical methods but newly packaged for nutritional self-monitoring.",
+          "build_cost_estimate": "$1,500\u2013$3,000",
+          "build_time_estimate": "14\u201328 days",
+          "components": {
+            "ascorbic_acid_reagent_phosphomolybdate": "$80",
+            "magnesium_reagent_titan_yellow": "$50",
+            "ketone_reagent_nitroprusside": "$40",
+            "pH_indicator_panel": "$20",
+            "filter_paper_sheets": "$50",
+            "blister_foil_packaging": "$150",
+            "color_reference_chart_design_print": "$120",
+            "lab_validation_panel_testing": "$1,000",
+            "total": "$1,510"
+          },
+          "novelty_verification": {
+            "method": "web_search(\"urine test strip micronutrient vitamin C magnesium home\") + web_search(\"consumer nutrition urine dipstick product\")",
+            "result": "Standard urine dipsticks (Siemens Multistix, Bayer) test glucose, protein, blood, leukocytes, ketones, pH, specific gravity, urobilinogen \u2014 but NOT vitamin C, magnesium, or general nutritional status. No consumer product exists specifically for tracking dietary nutrient sufficiency via urine. The closest is a mail-in micronutrient blood test (Vibrant America, Genova Diagnostics \u2014 $150-$400). A simple paper strip for nutritional tracking is genuinely novel \u2014 current options are either medical-grade urinalysis strips (wrong analytes) or expensive blood panels (wrong price point and turnaround time).",
+            "blue_ocean_status": "CONFIRMED \u2014 no nutritional self-monitoring urine strip product exists"
+          },
+          "why_better": [
+            "People on restrictive diets (keto, vegan, carnivore, elimination) currently have no affordable way to check if they're getting enough key nutrients \u2014 they rely on guesswork or expensive quarterly blood panels",
+            "Standard medical urine strips address infection and metabolic disease, NOT nutritional status \u2014 completely different analyte set",
+            "Mail-in micronutrient tests cost $150-$400 and take 2-3 weeks for results \u2014 useless for real-time dietary adjustment",
+            "Each test costs ~$0.60 vs $150+ for lab panels \u2014 makes daily/weekly self-monitoring economically viable",
+            "Vitamin C and magnesium are particularly relevant because vegans/vegetarians risk deficiency, and these are NOT checked by any existing home test"
+          ],
+          "morphological_grid_inspiration": {
+            "object_slot": "object/count \u2192 test one body (urine sample) at a time",
+            "action_slot": "action/identity \u2192 same readout mechanism each time for comparability",
+            "frequency_slot": "frequency/boundary \u2192 at most once per day (morning routine)",
+            "direction_slot": "direction/identity \u2192 consistent interpretation (trend tracking over time)"
+          }
+        }
+      ],
+      "count": 4
+    },
+    "climate": {
+      "name": "Climate & Environment",
+      "ideas": [
+        {
+          "title": "Biochar Compost Methane Filter \u2014 Replaceable Cartridge for Home Compost Bins",
+          "description": "A replaceable biochar filter cartridge designed to fit standard 5-inch home countertop compost bins. Unlike standard activated charcoal filters that only absorb odors, this biochar cartridge is engineered with high-surface-area biochar (600+ m\u00b2/g) specifically optimized to adsorb methane (CH\u2084) and ammonia (NH\u2083) produced during anaerobic micro-zones in home composting. When saturated after 3-4 months, the spent cartridge is removed and mixed directly into garden soil \u2014 the biochar has now been 'charged' with compost gases and acts as a soil amendment + carbon sequestering agent. Circular lifecycle: waste biomass \u2192 biochar \u2192 methane capture \u2192 soil carbon. Sold as a subscription (3-pack per year) with a simple smartphone app to log 'cartridges diverted to soil' as rough carbon offset metrics.",
+          "implementation_plan": "Week 1: Source high-surface-area biochar from a local producer (e.g., Pacific Biochar, Wakefield Biochar). Test 5 biochar types for methane/ammonia adsorption using a DIY chamber with a $35 SCD30 CO\u2082 + $20 MQ-4 methane sensor. Week 2: Laser-cut or 3D-print cartridge housing that fits standard 5'' compost bin lids. Week 3: Design and print packaging, build a simple landing page + order form. Week 4: Produce first batch of 50 cartridges, validate with 10 beta testers using consumer CO\u2082/methane detector strips ($8/pack).",
+          "target_users": "Home composters (45M US households compost), urban gardeners, zero-waste advocates, Lomi/compost machine users, subscribers to mill.com or FoodCycler. Anyone with a countertop compost bin who wants to turn their waste management into measurable climate action.",
+          "build_cost_estimate": 420,
+          "time_to_mvp_days": 25,
+          "novelty_score": 8,
+          "blue_ocean_score": 9,
+          "web_research_summary": "Activated charcoal odor filters for compost bins are ubiquitous ($2.75-$5 each, sold by Zefiro/Fillaree/Amazon generic). These use standard activated charcoal, are disposed of in trash, and only claim odor absorption \u2014 zero mention of methane or GHG capture. WSU research (Crow Tech Report, 2023) demonstrated biochar cocktails adsorb 35-60% methane and eliminate detectable ammonia from composting. HOTBIN's integrated biochar filter exists but is built into their specific hot composter, not as a universal cartridge. SoilFixer UK sells biochar for AD/landfill gas filtration at industrial scale. No consumer product positions biochar as a methane-capture + soil-amendment cartridge with circular lifecycle. The existing charcoal filters end up in landfill; this biochar filter becomes beneficial soil carbon when spent.",
+          "why_better": "Standard charcoal filters (a) are disposed to landfill after use, (b) don't capture methane, (c) don't provide user feedback on carbon impact. This biochar filter (1) adsorbs methane and ammonia during use (reducing home compost's GHG footprint by up to 60%), (2) becomes a beneficial soil amendment when retired (biochar is permanent carbon in soil, per IPCC), (3) creates a tangible carbon-action loop for home composters. At ~$15/year subscription vs $11/year for disposable charcoal, it's marginally more expensive but carbon-negative instead of carbon-neutral. Morphological grid inspiration: Changed INSTRUMENT from generic charcoal (standard) to engineered biochar, and changed RECIPIENT from trash-to-landfill to soil-as-carbon-sink."
+        },
+        {
+          "title": "Desktop Algae Biofertilizer Generator \u2014 'AlgaFeeder' for Houseplants",
+          "description": "A self-contained countertop photobioreactor (~12'' tall, 1L capacity) that continuously grows chlorophyte (Chlorella vulgaris) or cyanobacteria (Nostoc commune) on windowsill sunlight + a LED strip. The system automatically siphons ~50ml of concentrated liquid algae biomass daily through a drip line into nearby houseplant pots. Each milliliter of drained algae slurry contains 4-5 billion cells rich in nitrogen, phosphorus, potassium, and plant growth hormones (auxins, gibberellins). The CO\u2082 from indoor air feeds the algae, producing ~1.3g CO\u2082 captured per gram of biomass grown. Result: houseplant fertilizer with zero manufacturing footprint, active carbon capture visible in the container, and a closed-loop indoor ecosystem. Includes a manual air pump (2 pumps/day) for CO\u2082 exchange; no electricity needed except optional LED booster.",
+          "implementation_plan": "Week 1: Purchase Chlorella vulgaris starter culture ($15, Carolina Biological), 1L borosilicate glass bottle, aquarium air stone, tubing, silicone stoppers. Set up initial culture and optimize liquid growth medium (BG-11 or simplified Miracle-Gro based). Week 2: Design and 3D-print mounting cradle with drip valve; source 24V mini peristaltic pump ($12, AliExpress) for timed dosing. Week 3: Build Arduino Nano timer circuit (operates pump 2x daily for 30 sec), integrate with 1W warm-white LED for cloudy days. Week 4: Test 10-day algae growth curve, calibrate dosing volume, film demo video, create assembly guide and GitHub page.",
+          "target_users": "Houseplant enthusiasts (33M US households), apartment dwellers wanting visible climate action, plant parents replacing synthetic fertilizer, biophilic design market, hydroponic hobbyists, science-education families.",
+          "build_cost_estimate": 95,
+          "time_to_mvp_days": 21,
+          "novelty_score": 7,
+          "blue_ocean_score": 8,
+          "web_research_summary": "DIY algae photobioreactors are well-documented as hobby projects (Instructables, CleanTechnica 2009, Mother Earth News 2022). Algae Explorer science kit ($43) exists for education. REGENiGROW ($50/gallon) sells bottled cyanobacteria-derived soil amendment. Nostoc Biotech sells powdered cyanobacteria biofertilizer. Algaeo's AutoModule ($thousands) is farm-scale. Numerous liquid fertilizer dispensers exist (EZ-FLO, Chapin HydroFeed). However, NO product integrates continuous algae cultivation with automatic houseplant dosing as a single consumer appliance. The closest product is the hobbyist 'algae CO2 scrubber for planted aquariums' \u2014 different use case. This concept combines: (a) windowsill bioreactor, (b) automatic plant dripping, (c) visible carbon capture demonstration \u2014 an unoccupied niche at the intersection of biophilic design, carbon action, and houseplant care.",
+          "why_better": "Bottled liquid houseplant fertilizers (a) require manufacturing, transport, plastic packaging, (b) are synthetic or shipped from far away, (c) do nothing for carbon. AlgaFeeder (1) produces fertilizer on-site with zero shipping/plastic, (2) actively captures CO\u2082 from room air (visible: water turns green as algae grows), (3) creates an educational 'living carbon dashboard' \u2014 the murkier the water, the more CO\u2082 captured this week, (4) costs ~$95 to build vs $40-60/year on bottled fertilizer + gives carbon capture. Morphological grid inspiration: Changed PLACE from 'farm/pond' (industrial algae) to 'windowsill' and changed AGENT from 'manufacturing facility' to 'houseplant owner doing it daily'."
+        },
+        {
+          "title": "Home Enhanced Weathering Verification Kit \u2014 'RockProof'",
+          "description": "A consumer kit bundling (a) 5 lbs of high-Ca basalt or wollastonite rock dust specifically sourced for carbon capture (not generic garden rock dust), (b) a simple electrical conductivity (EC) + pH meter probe ($25), (c) a week-1 and week-4 soil leachate testing protocol, and (d) a web app that estimates CO\u2082 captured based on measured alkalinity increase (delta conductivity over 4 weeks). The user: 1) mixes basalt dust into a pot or garden bed, 2) takes weekly EC/pH readings of runoff water, 3) enters values into the web app, which uses the peer-reviewed EC-to-total-alkalinity proxy formula (Carbon Drawdown, 2026 \u2014 2-year greenhouse study of 18 soils \u00d7 18 feedstocks showed EC tracks alkalinity with R\u00b2\u22480.85) to estimate grams of CO\u2082 converted to bicarbonate. Democratizes MRV (monitoring, reporting, verification) for enhanced weathering \u2014 currently only available to large carbon credit projects.",
+          "implementation_plan": "Week 1: Source basalt rock dust (3 suppliers: Rock Dust Local, Cascade Minerals, local quarry). Test EC/pH response curves with 10g/100g/500g application rates in pot trials. Build Python calculator based on Carbon Drawdown study formulas. Week 2: Source generic EC+pH combo meter ($22, HiLetGo), design simplified protocol card (3 steps with photos). Build web app (Streamlit or simple Flask) with input fields for soil volume, rock mass, delta EC, pH. Week 3: Test kit with 5 gardener beta testers over 2 weeks, verify calculator outputs against literature values (target: 0.5-2 g CO\u2082/kg basalt/year for home garden rates). Week 4: Produce 20 MVP kits (bags + probe + protocol card + QR code to app).",
+          "target_users": "Climate-conscious gardeners (want to prove their actions matter), soil health enthusiasts, regenerative gardeners, carbon-curious farmers (<5 acres), Master Gardener programs, environmental science classrooms.",
+          "build_cost_estimate": 145,
+          "time_to_mvp_days": 28,
+          "novelty_score": 9,
+          "blue_ocean_score": 9,
+          "web_research_summary": "Enhanced weathering is a hot CDR method (Heirloom, Lithos, InPlanet, UNDO) \u2014 all operate at farm/industrial scale, selling carbon credits for $100-600/ton CO\u2082. Rock dust is sold for gardens (Azomite $28/44lb, basalt, glacial) but marketed as a mineral fertilizer, NOT for carbon capture. Soil test kits are plentiful (MySoil $30, microBIOMETER $85, Alluvial Soil Lab $109+). Scientific MRV research for EW (Carbon Drawdown 2026 study, Frontiers 2024/2025) establishes EC as a valid low-cost proxy for alkalinity. But zero consumer products combine rock dust with EC monitoring and carbon calculation. The Puro.earth ERW methodology and Isometric Protocol require expensive lab analysis \u2014 inaccessible to individuals. This kit would be the first consumer-grade EW carbon verification tool.",
+          "why_better": "Consumers can buy rock dust today, but (a) can't measure if it's actually capturing carbon, (b) have no feedback loop, (c) no way to demonstrate impact. RockProof provides (1) visible proof: watch EC readings rise as carbon is captured, (2) quantified impact: 'Your 5 lbs of basalt captured ~45g CO\u2082 this month \u2014 equivalent to charging 5 smartphones,' (3) gamified climate action: the app shows cumulative carbon captured over seasons. Morphological grid inspiration: Changed RECIPIENT from 'carbon credit registries' (institutional) to 'home gardeners' (individual) and changed DIRECTION from 'field-scale MRV' to 'pot-scale verification democratized'."
+        },
+        {
+          "title": "DIY Soil Carbon Pulse Monitor \u2014 'SoilBreathe' Arduino Kit",
+          "description": "An open-source, build-it-yourself kit ($85) for measuring soil CO\u2082 respiration flux \u2014 the rate at which soil microbes 'breathe' out carbon. This is the single most important metric for soil health AND carbon sequestration verification. The kit uses an SCD30 CO\u2082 sensor ($45), Arduino Nano ($5), small chamber lid ($3 printed), and a soil collar ($2 PVC). The user: (1) inserts the collar into soil, (2) seals the SCD30 chamber on top, (3) hits start \u2014 the device logs CO\u2082 concentration rise over 5 minutes, (4) calculates flux in \u00b5mol CO\u2082/m\u00b2/s. A companion web dashboard shows whether the soil is gaining carbon (low respiration = good) or losing it (high respiration = poor). Unlike $15,000 LI-COR gas analyzers used by researchers, this puts real soil carbon flux data in gardeners' hands. Deliberately open-source to create a community dataset \u2014 aggregate anonymous readings to build the first citizen-science soil respiration map.",
+          "implementation_plan": "Week 1: Order 10x SCD30 sensors, 5x Arduino Nanos, 10x DS3231 RTC modules, microSD card modules, prototyping boards \u2014 total $420. Adapt open-source code from CO2mmunity (GitHub, ARC-Net, 2025) and Fluxbots (Forbes et al., 2023 JGR-Biogeosciences). Week 2: 3D-print 5 chamber lids (parametric STL matching standard 4'' PVC couplers). Wire all components, write simplified Arduino sketch (1 button, 3 LEDs: red/yellow/green for respiration level). Week 3: Calibrate against known CO\u2082 concentrations (soda-lime trap method per CO2mmunity protocol \u2014 using HCl + CaCO\u2083 syringe reference gas). Verify against ambient air (420 ppm). Week 4: Write assembly guide (with photos), build Streamlit dashboard for data upload, create GitHub repo, test with 5 local gardeners.",
+          "target_users": "Regenerative gardeners who want to prove their no-till/compost practices are building soil carbon, permaculture practitioners, Master Gardener data collectors, agriscience teachers, carbon farming enthusiasts, homesteaders.",
+          "build_cost_estimate": 850,
+          "time_to_mvp_days": 22,
+          "novelty_score": 8,
+          "blue_ocean_score": 8,
+          "web_research_summary": "Research-grade open-source soil CO\u2082 flux systems exist: CO2mmunity (Terrapulse, ~$200 parts, 2025), Fluxbots (~$200/unit, JGR-Biogeosciences 2023), LC-SS (~$700, SOIL journal 2025). All target scientific/academic users \u2014 documentation assumes electronics experience. Commercial instruments (LI-COR $15k+). Consumer soil tests are all indirect proxies: microBIOMETER (microbial mass), Solvita (CO\u2082 burst, $120/kit), MySoil (nutrients). No product packages a real-time soil CO\u2082 flux sensor as a consumer DIY kit. This would be the first 'garage-friendly' soil respiration monitor \u2014 a blue ocean between hobbyist Arduino projects and professional lab equipment.",
+          "why_better": "Current options: (a) $15k LI-COR (too expensive), (b) $120 Solvita lab kit (one-shot, send to lab), (c) Arduino projects from GitHub (no consumer packaging). SoilBreathe: (1) costs $85, (2) gives real-time results in 5 minutes, (3) designed for non-engineers (1-button operation, color-coded LED, picture guide), (4) builds a community dataset \u2014 every reading helps train the model. Key insight from morphological grid: Changed TIME from 'annual lab test' (frequency = boundary, one test per season) to 'weekly 5-min measurement' (frequency = identity, the same short protocol each week, enabling time-series trend detection). Soil carbon change is invisible without data \u2014 this makes it visible."
+        },
+        {
+          "title": "Mail-Order Biochar Prescription \u2014 'BioSoilMatch' for Home Gardens",
+          "description": "A mail-in soil test service + personalized biochar recommendation for home gardeners. The user sends 2 cups of soil in a pre-paid mailer. The lab runs: soil pH, texture (sand/silt/clay), organic matter (LOI), and cation exchange capacity (CEC) \u2014 the 4 parameters that determine optimal biochar type, particle size, and application rate. Results come back as a personalized 'biochar prescription': 'Your clay-loam soil (pH 6.2) needs 15% hardwood biochar (1-3mm, pH 8.5) at 1.2 lbs per 10 sq ft, mixed with 20% compost for charging. Recommended blend: Pacific Biochar + local compost.' Includes direct links to buy the exact biochar size/blend from the nearest supplier (using USDA Soil Web Survey data + Pacific Northwest Biochar Atlas methodology). Unlike farm-scale custom blends ($thousands/ton), this is optimized for 20-200 sq ft garden beds. Carbon offset equivalent printed on each prescription: 'Following this plan captures ~X kg CO\u2082 eq over 1 year.'",
+          "implementation_plan": "Week 1: Partner with a low-cost soil lab (MySoil, Logan Labs, or local extension \u2014 pH+OM+CEC+texture ~$25/test). Build formula engine using USDA Web Soil Survey API and PNW Biochar Atlas decision logic (Python: pandas to map soil properties \u2192 biochar recommendation matrix from published meta-analyses). Week 2: Build simple web interface (Flask) \u2014 user enters shipping address, pays $35, receives printable shipping label. Backend generates prescription PDF. Week 3: Source 10 sample biochar blends from 3 suppliers, photograph for recommendation display. Integrate affiliate links to retail biochar products. Week 4: Test with 10 gardeners (comparison: recommendation vs generic '10% by volume rule'), run validation survey, iterate on prescription format.",
+          "target_users": "Home vegetable gardeners (35M US), weekend soil enthusiasts confused by biochar options, raised-bed gardeners, permaculture designers, suburban food growers, Master Gardener program members.",
+          "build_cost_estimate": 380,
+          "time_to_mvp_days": 20,
+          "novelty_score": 7,
+          "blue_ocean_score": 7,
+          "web_research_summary": "The PNW Biochar Atlas provides a Biochar Selection Tool (free, but requires entering soil data manually \u2014 complex UI). USDA Web Soil Survey has a Dynamic Soil Properties Response to Biochar tool (also free, USDA interface). Super Biochar offers farm-scale custom blends with diagnostics ($10k+/project). Jeden Bioscience offers custom biochar inoculation (commercial). Pacific Biochar and Wakefield Biochar have simple rate calculators (10-20% by volume generic). The Biochar App on Google Play is for carbon credits. No service combines: (a) mail-in soil test, (b) personalized biochar type/size/rate recommendation, (c) direct purchase links, (d) consumer-friendly 'prescription' format, (e) explicit carbon capture estimate. Existing free tools require navigating USDA interfaces; existing custom blends are farm-scale. This fills the gap between 'free but hard to use' and 'custom but for acres.'",
+          "why_better": "Current advice for home gardeners: 'add 10% biochar by volume' \u2014 which is wrong for half of gardens (meta-analyses show biochar's effects depend on soil pH, texture, and existing OM). Using too much on high-pH soil harms yield; wrong particle size on clay causes water-logging. BioSoilMatch (1) uses your actual soil data, (2) recommends specific biochar type + size + rate with scientific rationale, (3) quantifies your carbon impact, (4) removes guesswork that leads to disappointing results. Morphological grid inspiration: Changed FREQUENCY from 'one-time guess' (standard) to 'annual prescription renewal with trend tracking' and changed SCALE from 'farm/field (tons)' to 'home garden (pounds).'"
+        }
+      ],
+      "count": 5
+    },
+    "unsolved": {
+      "name": "Unsolved Problems",
+      "ideas": [
+        {
+          "title": "PhantomHack \u2014 Deliberate Reversible Phantom Sound Induction Kit for Perception Exploration",
+          "description": "A DIY protocol + hardware kit that deliberately induces reversible phantom auditory sensations (tinnitus) in normal-hearing individuals as a tool for consciousness exploration and perceptual plasticity training. Based on peer-reviewed research (Schilling et al., PLOS ONE 2012; Schaette & Kempter, 2009), wearing a high-attenuation earplug in one ear for 5-7 days reliably produces reversible phantom sounds in ~78% of subjects (14/18 in the published study). This idea flips tinnitus \u2014 normally a pathological condition \u2014 into a deliberate, contained, first-person exploration tool for understanding Bayesian predictive coding, sensory uncertainty resolution, and brain plasticity. The kit includes medical-grade silicone earplugs (custom-moldable), a structured daily log app (web-app), pre/post frequency matching tests, and a safety protocol.",
+          "implementation_plan": "Phase 1 (Days 1-7): Build web app with React + PWA for daily logging, tinnitus frequency matching (Web Audio API sine tone generator with slider), and earplug compliance timer. Phase 2 (Days 8-14): Source medical-grade silicone earplugs (e.g., Mack's Pillow Soft, ~$12/pack). Build packaging as a 'science kit'. Phase 3 (Days 15-21): Create safety protocol PDF (contraindications: no pre-existing tinnitus, no Meniere's, no hearing loss). Write structured 7-day protocol with morning/evening check-ins. Phase 4 (Days 22-28): Test with 2-3 volunteers, iterate on instructions. Ship as digital download + physical earplug kit via simple e-commerce.",
+          "target_users": "Consciousness explorers, perception hackers, neuroscience students, biohackers, meditators interested in first-person phenomenology of phantom percepts, psychology researchers studying tinnitus mechanisms.",
+          "build_cost_estimate": 140,
+          "time_to_mvp_days": 21,
+          "novelty_score": 10,
+          "blue_ocean_score": 9,
+          "web_research_summary": "Searches: 'tinnitus induction device deliberately create tinnitus', 'earplug induced tinnitus experiment protocol', 'voluntary tinnitus experiment protocol', 'auditory phantom OR sensory deprivation perception hacking kit'. Found no commercial product. Research confirms paradigm: PLOS ONE 2012 (Schilling et al.) demonstrated 14/18 healthy subjects developed reversible phantom sounds after 7 days unilateral earplug use. All existing tinnitus products are TREATMENT devices (Acoustic CR Neuromodulation, Susan Shore Device, hearing aids/maskers). No product exists for deliberate induction as an exploration tool. The EurekIA egg targets hypnagogic creativity, not phantom percepts. This is a completely unserved niche.",
+          "why_better": "Alternatives are either (a) expensive clinical tinnitus therapy devices ($500-5000) that treat existing tinnitus, or (b) theoretical explanations of predictive coding without a practical tool. PhantomHack gives direct first-person experience of Bayesian brain mechanisms for under $50. Unlike floating in a sensory deprivation tank ($60-100/session), it can be done at home with a $12 earplug. It uniquely flips a medical condition into a structured learning tool. Morphological analysis: agent=self, action=induce, object=phantom auditory percept, instrument=earplug (auditory deprivation), recipient=self, place=home, direction=reversible (7 days on, instant reversal off)."
+        },
+        {
+          "title": "ChronoPupil \u2014 Circadian Phase Detection via Smartphone Pupillometry",
+          "description": "A smartphone web app that determines the user's chronotype and circadian phase by measuring the pupillary light reflex (PLR) using the front-facing camera. Research shows melanopsin-driven ipRGCs (intrinsically photosensitive retinal ganglion cells) mediate both the PLR and circadian entrainment, and PLR parameters (constriction velocity, dilation velocity, sustained post-illumination pupil response) systematically vary with circadian phase and chronotype (Zeitzer et al., 2011; M\u00fcnch et al., 2012; Rukmini et al., 2019). Existing smartphone pupillometry apps (PupilScreen, MindMirror, SmartPLR) focus exclusively on TBI/concussion detection. No app uses PLR to estimate circadian timing. ChronoPupil fills this gap: a 30-second test using the phone's flash + camera yields a circadian phase estimate without expensive melatonin assays or actigraphy watches.",
+          "implementation_plan": "Phase 1 (Days 1-5): Build computer vision pipeline using MediaPipe face mesh to extract iris contours, track pupil diameter at 30fps during flash stimulus. Implement calibration (ambient light sensor reading, distance estimation). Phase 2 (Days 6-12): Implement PLR parameter computation (latency, constriction velocity, dilation velocity, post-illumination pupil response / PIPR). Phase 3 (Days 13-18): Build reference model from literature values \u2014 correlate PLR parameters with chronotype classification (morning/intermediate/evening). Phase 4 (Days 19-25): Build PWA frontend with dark mode UI, step-by-step test instructions (dark room, 2 min adaptation, flash test), display chronotype + optimal sleep/wake windows. Phase 5 (Days 26-28): Calibrate with 5-10 users, compare against MEQ-SA questionnaire. Publish as free PWA.",
+          "target_users": "Anyone wanting to optimize sleep timing, biohackers, shift workers, frequent travelers (jet lag), people with circadian rhythm disorders who want a quick objective chronotype test without expensive lab tests.",
+          "build_cost_estimate": 0,
+          "time_to_mvp_days": 28,
+          "novelty_score": 9,
+          "blue_ocean_score": 8,
+          "web_research_summary": "Searches: 'chronotype detection pupil light reflex circadian app', 'pupillometry chronotype app determine morningness eveningness', 'pupil light reflex chronotype calculator app circadian phase', 'smartphone pupillometry chronotype detection app commercial product'. Found: At least 5 smartphone pupillometry research prototypes/apps exist (PupilScreen, MindMirror, SmartPLR, Neice 2021, McAnany 2018) but ALL target TBI/concussion or neurological assessment \u2014 NONE target chronotype or circadian phase. Research evidence: Rukmini et al. 2019 (Nature Sci Rep) showed PLR can distinguish morning vs evening chronotypes via PIPR. M\u00fcnch et al. 2012 showed circadian and wake-dependent effects on PLR. Commercial chronotype tools are questionnaires (MEQ, MCTQ) or wearables (Oura, Whoop) \u2014 no objective 30-second physiological test exists. Blue ocean.",
+          "why_better": "Existing chronotype tools: (a) MEQ questionnaire is subjective, takes 10 min, biased by self-perception; (b) Wearables (Oura $300+ Whoop $30/mo) need 2+ weeks of wear; (c) DLMO (dim light melatonin onset) is the gold standard but requires $200-500 lab test with saliva sampling at home for 6 hours. ChronoPupil: free, 30 seconds, objective physiological measure based on melanopsin-driven pupil response that directly measures the circadian photoreceptor system. Uses existing smartphone hardware. Built on peer-reviewed ipRGC/PLR science. Morphological analysis: agent=phone, action=measure, object=pupil response to light, instrument=flash+camera, recipient=user's circadian clock, place=dark room, direction=physiological phase estimation."
+        },
+        {
+          "title": "HypnoRecall \u2014 Hypnopompic Learning Reinforcement Protocol",
+          "description": "A structured protocol and smartphone app that targets the hypnopompic state (the transition from sleep to wakefulness, typically the first 15-30 minutes after waking) for optimal memory consolidation and learning reinforcement. While hypnagogic (falling asleep) products exist (EurekIA Egg for idea capture, Enkidu lamps for entrainment), and sleep-learning products exist (Hypnopedia app, Smartnap for deep sleep), the hypnopompic window is a documented 'golden hour' for memory reactivation \u2014 theta waves persist, the hippocampus is primed, and the neocortex is receptive. Research (Rasch & Born, 2013; Oudiette & Paller, 2013; Wamsley, 2019) shows that memory reactivation cues delivered during the awakening transition produce stronger recall. HypnoRecall delivers: a smart alarm timed to wake you during light sleep (like Sleep Cycle), then plays carefully spaced audio review of material you studied the night before, with progressive interleaving.",
+          "implementation_plan": "Phase 1 (Days 1-7): Build smart alarm using accelerometer+microphone sleep stage detection (phone on mattress, detect movement/breath patterns). Phase 2 (Days 8-14): Implement hypnopompic window playback system \u2014 user uploads study notes, app extracts key concepts via local NLP (transformers.js), generates spaced audio prompts. Phase 3 (Days 15-21): Design audio protocols based on literature: 10-min window, theta-frequency background binaural beat (4-7 Hz), increasing inter-prompt interval (10s, 20s, 40s), voice self-recording for personal relevance. Phase 4 (Days 22-28): Build morning quiz system (SRS-style) to test recall vs control, display learning retention gains. Cross-platform PWA with offline audio.",
+          "target_users": "Students (exam prep, language learning), professionals learning new skills, anyone wanting to maximize study time, language learners needing vocabulary retention, knowledge workers with continuous learning demands.",
+          "build_cost_estimate": 0,
+          "time_to_mvp_days": 28,
+          "novelty_score": 8,
+          "blue_ocean_score": 8,
+          "web_research_summary": "Searches: 'hypnopompic learning app post-waking audio learning reinforcement commercial', 'hypnagogic state learning device commercial product', 'sleep learning app 2024 2025'. Found: EurekIA Egg ($30, hypnagogic idea capture), Hypnopedia app (sleep learning during slow-wave sleep, $10/mo), Smartnap (deep sleep learning with wearable, German startup), Enkidu Light ($300-3000 hypnagogic lamps for AVE). NONE target the hypnopompic (waking) transition specifically. Research support: Wamsley 2019 (Current Opinion in Behavioral Sciences) reviews hypnopompic imagery's role in memory consolidation. Rasch & Born 2013 review targeted memory reactivation (TMR) effectiveness when timed to sleep-wake transitions. The gap is clear: all existing products focus on FALLING ASLEEP (hypnagogic) or DEEP SLEEP (slow-wave), skipping the waking transition entirely. Morphological analysis: agent=phone, action=reinforce, object=memory/learning, instrument=spaced audio recall prompts, recipient=user's hippocampus, place=hypnopompic transition, direction=temporal (post-waking only).",
+          "why_better": "Existing learning reinforcement tools: (a) Anki/flashcards (spaced repetition but while awake \u2014 time-consuming); (b) Sleep learning apps (Hypnopedia, Smartnap) target DEEP sleep where new learning is weakly encoded \u2014 TMR works for consolidation but not new encoding; (c) Morning review (no timing optimization). HypnoRecall specifically targets the biologically optimal window: theta-rich post-waking state where the brain is transitioning from memory consolidation mode to active encoding mode. No other product claims this specific temporal window. Free vs $10-30/mo for alternatives."
+        },
+        {
+          "title": "VoiceAge \u2014 Offline Biological Age Estimation from Voice Biomarkers",
+          "description": "A fully offline web app that estimates biological age from 30 seconds of voice recording. Voice biomarkers \u2014 including jitter (frequency perturbation), shimmer (amplitude perturbation), fundamental frequency variation, harmonic-to-noise ratio, and vocal tremor rate \u2014 are well-documented correlates of chronological and biological age (Linville, 2001; Goy et al., 2013; Harnsberger et al., 2008; Torre & Barlow, 2009). Voice aging reflects neuromuscular aging, respiratory system decline, and vocal fold tissue changes. Unlike facial aging clocks (PhotoAgeClock, Muhdo) that require cloud processing, VoiceAge runs entirely client-side via TensorFlow.js or ONNX runtime in the browser. No data leaves the device. Can be used longitudinally to track 'voice age' vs chronological age, with voice age acceleration as a potential healthspan marker. Open the app, record a standard phrase, get an estimate in seconds.",
+          "implementation_plan": "Phase 1 (Days 1-5): Curate training data from public datasets (UT-Vocal, VOiCES, NKI-CCRT, or use pre-trained wav2vec 2.0 + age regression heads found on Hugging Face). Phase 2 (Days 6-12): Fine-tune a regression model (e.g., wav2vec 2.0 with age prediction head) on voice + age data. Export to ONNX format. Phase 3 (Days 13-18): Build feature extractor pipeline \u2014 PRiSM (PyTorch) or librosa.js for jitter, shimmer, HNR, F0 stats, formant dispersion \u2014 as secondary feature set. Phase 4 (Days 19-24): Build PWA frontend: record audio via Web Audio API (MediaRecorder), run inference via ONNX Runtime Web, display biological age estimate + confidence interval + feature breakdown. Phase 5 (Days 25-28): Test with 10+ users, calibrate prediction intervals, add longitudinal tracking (indexedDB for local storage).",
+          "target_users": "Longevity enthusiasts (comparing biological vs chronological age), biohackers tracking intervention effects, quantified-self community, vocal health monitoring, general curiosity.",
+          "build_cost_estimate": 0,
+          "time_to_mvp_days": 28,
+          "novelty_score": 8,
+          "blue_ocean_score": 7,
+          "web_research_summary": "Searches: 'biological age OR aging clock app smartphone camera test', 'smartphone aging clock face photo app biological age', 'voice age estimation biological age app'. Found: Facial aging clocks exist \u2014 Muhdo (face scan + DNA + cognitive tests, subscription), PhotoAgeClock (research project, eye corner photos), various 'how old do I look' apps. Epigenetic clocks: Horvath clock, DunedinPACE ($300-1000 lab tests). Voice aging: research exists (Linville, Torre, Goy) showing voice biomarkers correlate with age, but NO standalone consumer app for biological age from voice. Clinical voice analysis tools exist (e.g., Multi-Dimensional Voice Program by Pentax Medical, $3000+). No offline, private, consumer voice age app. The pre-trained wav2vec 2.0 age regression models on Hugging Face exist but are not wrapped into a consumer product. Blue ocean gap verified.",
+          "why_better": "Alternatives: (a) Epigenetic clocks ($300-1000 per test, mail-in blood/saliva); (b) Facial photo clocks (Muhdo $50/yr but requires cloud processing, data privacy concerns); (c) Grip strength/chair stand tests (inexpensive but crude, single dimension). VoiceAge: completely free, 30 seconds, no data uploaded (privacy-first), zero hardware cost (just a phone microphone). Voice reflects neuromuscular aging (laryngeal nerve, vagus nerve), respiratory aging (subglottal pressure control), and tissue aging (vocal fold stiffening) \u2014 a multi-system biomarker in one 30-second test. Unique in being fully offline. Morphological analysis: agent=phone microphone, action=analyze, object=voice recording, instrument=neural network on device, recipient=user's biological age estimate, place=anywhere (offline), direction=longitudinal trend tracking."
+        },
+        {
+          "title": "ReflexAge \u2014 Smartphone-Based Reflex Latency Estimation for Neurological Aging Tracking",
+          "description": "A smartphone app using high-speed slow-motion video (240fps, available on most mid-range+ phones since 2020) to measure patellar (knee-jerk) reflex latency and velocity with sub-millisecond precision. Reflex latency is a well-documented biomarker of neurological aging \u2014 it increases ~0.6ms per year after age 20 (Nardone et al., 1989; Clarkson, 1978; Koceja et al., 2000). Slower reflexes correlate not just with chronological age but with neurological age and neurodegeneration risk. No smartphone app currently measures reflex latency; it requires either specialized equipment (Biopac EMG systems, $2000+) or a doctor's reflex hammer and practiced judgment. ReflexAge uses the phone's slow-mo camera to capture the reflex arc execution: the frame when the hammer strikes the patellar tendon and the frame when the leg first moves are annotated automatically via optical flow analysis (Lucas-Kanade or RAFT-lite). No wearables, no external sensors.",
+          "implementation_plan": "Phase 1 (Days 1-7): Build optical flow pipeline \u2014 use MediaPipe Pose to track leg landmarks, detect reflex onset via velocity threshold in limb displacement (sudden extension > 0.5 rad/s triggers timestamp). Phase 2 (Days 8-14): Implement slow-mo video capture (MediaRecorder API with 120/240fps constraint check), frame-accurate timing. Phase 3 (Days 15-21): Build reflex latency computation \u2014 hammer impact frame (detected via wrist acceleration) to first leg displacement frame. Reference norms from literature (mean patellar reflex latency ~20ms in 20s, increases to ~30ms in 70s). Build age correlation model. Phase 4 (Days 22-28): Build PWA with dark mode, step-by-step protocol (sitting on table edge with leg dangling, partner taps patellar tendon with phone edge, phone records at 240fps), display reflex age vs chrono age, longitudinal tracking.",
+          "target_users": "Longevity enthusiasts seeking non-invasive neurological health markers, older adults monitoring fall risk, sports medicine tracking recovery, quantified-self community.",
+          "build_cost_estimate": 0,
+          "time_to_mvp_days": 28,
+          "novelty_score": 9,
+          "blue_ocean_score": 9,
+          "web_research_summary": "Searches: 'reflex test smartphone app biological age', 'patellar reflex measurement app', 'slow motion reflex latency app'. Found: Clinical reflex hammers with sensors (e.g., Queen Square reflex hammer with accelerometer, $500+), EMG-based reflex measurement systems ($2000+). No smartphone app measures reflex latency. 'Reflex test' apps on app stores are reaction time tests (tap-screen tests \u2014 NOT physiological reflex arcs). Reaction time involves cortical processing (200-300ms) vs reflex arc (~20ms spinal). No overlap. Reflex latency as aging biomarker: Nardone 1989, Clarkson 1978, Koceja 2000 all confirm age-related slowing of H-reflex and patellar reflex. No consumer product exists for this. Verified blue ocean.",
+          "why_better": "Alternatives: (a) Reaction time apps (common, measure cognitive processing, NOT spinal reflex); (b) Clinical EMG reflex measurement (unavailable to consumers, $2000+); (c) Doctor's reflex hammer (subjective 0-4 scale, qualitative). ReflexAge: free, uses existing phone hardware (240fps camera), objective quantitative measurement in ms, tracks a specific biomarker of neurological aging that no other consumer tool measures. Reflex latency reflects large-fiber peripheral nerve conduction velocity, spinal synapse integrity, and muscle spindle sensitivity \u2014 a real multi-system aging marker. Morphological analysis: agent=phone camera, action=measure, object=patellar reflex latency, instrument=240fps slow-motion video + optical flow, recipient=user's nervous system health estimate, place=home, direction=longitudinal trend."
+        }
+      ],
+      "count": 5
+    }
+  }
+}

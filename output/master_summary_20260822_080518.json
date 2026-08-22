@@ -1,0 +1,179 @@
+{
+  "generated_at": "20260822_080518",
+  "total_domains": 7,
+  "results": {
+    "saas": {
+      "domain_name": "SaaS & Software",
+      "blue_ocean_count": 0,
+      "top_ideas": []
+    },
+    "brain": {
+      "domain_name": "Brain Hacking & Neural Tech",
+      "blue_ocean_count": 0,
+      "top_ideas": []
+    },
+    "unsolved": {
+      "domain_name": "Unsolved Human Problems",
+      "blue_ocean_count": 0,
+      "top_ideas": []
+    },
+    "crypto": {
+      "domain_name": "Crypto & Decryption",
+      "blue_ocean_count": 0,
+      "top_ideas": []
+    },
+    "physics": {
+      "domain_name": "Physics & Energy",
+      "blue_ocean_count": 8,
+      "top_ideas": [
+        {
+          "id": "a8461762369e",
+          "description": "theoretical breakthrough manipulate zero-point energy",
+          "novelty_score": 10.0,
+          "blue_ocean_score": 8.4,
+          "feasibility_score": 6.0,
+          "build_cost_estimate": 3400,
+          "time_to_mvp_days": 23
+        },
+        {
+          "id": "985a0dcc37f4",
+          "description": "practical device manipulate zero-point energy",
+          "novelty_score": 10.0,
+          "blue_ocean_score": 8.4,
+          "feasibility_score": 6.0,
+          "build_cost_estimate": 3400,
+          "time_to_mvp_days": 23
+        },
+        {
+          "id": "0a6dd1876198",
+          "description": "observation method manipulate zero-point energy",
+          "novelty_score": 10.0,
+          "blue_ocean_score": 8.4,
+          "feasibility_score": 6.0,
+          "build_cost_estimate": 3400,
+          "time_to_mvp_days": 23
+        },
+        {
+          "id": "5ebb6eef779a",
+          "description": "simulation manipulate zero-point energy",
+          "novelty_score": 10.0,
+          "blue_ocean_score": 8.4,
+          "feasibility_score": 6.0,
+          "build_cost_estimate": 3400,
+          "time_to_mvp_days": 23
+        },
+        {
+          "id": "c2f226321de0",
+          "description": "mathematical framework manipulate zero-point energy",
+          "novelty_score": 10.0,
+          "blue_ocean_score": 8.4,
+          "feasibility_score": 6.0,
+          "build_cost_estimate": 3400,
+          "time_to_mvp_days": 23
+        }
+      ]
+    },
+    "health": {
+      "domain_name": "Health & Medicine",
+      "blue_ocean_count": 8,
+      "top_ideas": [
+        {
+          "id": "4ccd6a6e63a5",
+          "description": "cure regenerate cancer",
+          "novelty_score": 9.0,
+          "blue_ocean_score": 8.6,
+          "feasibility_score": 8.0,
+          "build_cost_estimate": 1800,
+          "time_to_mvp_days": 13
+        },
+        {
+          "id": "c17df0b33fef",
+          "description": "cure regenerate cancer",
+          "novelty_score": 9.0,
+          "blue_ocean_score": 8.6,
+          "feasibility_score": 8.0,
+          "build_cost_estimate": 1800,
+          "time_to_mvp_days": 13
+        },
+        {
+          "id": "b7fdc3da5817",
+          "description": "cure regenerate cancer",
+          "novelty_score": 9.0,
+          "blue_ocean_score": 8.6,
+          "feasibility_score": 8.0,
+          "build_cost_estimate": 1800,
+          "time_to_mvp_days": 13
+        },
+        {
+          "id": "2f19e2f849e8",
+          "description": "cure regenerate cancer",
+          "novelty_score": 9.0,
+          "blue_ocean_score": 8.6,
+          "feasibility_score": 8.0,
+          "build_cost_estimate": 1800,
+          "time_to_mvp_days": 13
+        },
+        {
+          "id": "530b43f9348e",
+          "description": "cure regenerate cancer",
+          "novelty_score": 9.0,
+          "blue_ocean_score": 8.6,
+          "feasibility_score": 8.0,
+          "build_cost_estimate": 1800,
+          "time_to_mvp_days": 13
+        }
+      ]
+    },
+    "climate": {
+      "domain_name": "Climate & Environment",
+      "blue_ocean_count": 8,
+      "top_ideas": [
+        {
+          "id": "9131cd32c97a",
+          "description": "reverse damage sequester co2",
+          "novelty_score": 7.0,
+          "blue_ocean_score": 7.0,
+          "feasibility_score": 7.0,
+          "build_cost_estimate": 2600,
+          "time_to_mvp_days": 18
+        },
+        {
+          "id": "8c0c2eac1d63",
+          "description": "reverse damage sequester co2",
+          "novelty_score": 7.0,
+          "blue_ocean_score": 7.0,
+          "feasibility_score": 7.0,
+          "build_cost_estimate": 2600,
+          "time_to_mvp_days": 18
+        },
+        {
+          "id": "0829a7b21dce",
+          "description": "reverse damage sequester co2",
+          "novelty_score": 7.0,
+          "blue_ocean_score": 7.0,
+          "feasibility_score": 7.0,
+          "build_cost_estimate": 2600,
+          "time_to_mvp_days": 18
+        },
+        {
+          "id": "4f0f63354674",
+          "description": "reverse damage sequester co2",
+          "novelty_score": 7.0,
+          "blue_ocean_score": 7.0,
+          "feasibility_score": 7.0,
+          "build_cost_estimate": 2600,
+          "time_to_mvp_days": 18
+        },
+        {
+          "id": "98ec021a232c",
+          "description": "reverse damage sequester co2",
+          "novelty_score": 7.0,
+          "blue_ocean_score": 7.0,
+          "feasibility_score": 7.0,
+          "build_cost_estimate": 2600,
+          "time_to_mvp_days": 18
+        }
+      ]
+    }
+  }
+}
